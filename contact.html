@@ -1,0 +1,2890 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="تواصل مع مركز صيانة فيوتشر هوم — خدمة صيانة احترافية مستقلة متخصصة في أجهزة كريازي (ما بعد الضمان) على مدار الساعة." />
+  <meta name="keywords" content="صيانة كريازي, اتصل بنا, خدمة عملاء, واتساب, صيانة منزلية" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="اتصل بنا — مركز صيانة فيوتشر هوم" />
+  <meta property="og:description" content="تواصل معنا الآن للحصول على خدمة صيانة سريعة واحترافية لأجهزة كريازي." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_EG" />
+  <title>اتصل بنا — مركز صيانة فيوتشر هوم</title>
+
+  <!-- Google Fonts: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       CSS CUSTOM PROPERTIES — KIRIAZI DESIGN SYSTEM
+    ============================================================ */
+    :root {
+      --primary: #2e7d32;
+      --primary-dark: #1b5e20;
+      --primary-light: #66bb6a;
+      --accent: #43a047;
+      --accent-light: #81c784;
+      --accent-glow: rgba(198, 40, 40, 0.18);
+      --bg: #ffffff;
+      --bg-soft: #fafafa;
+      --bg-card: #ffffff;
+      --surface: #f5f5f5;
+      --border: #ebebeb;
+      --border-focus: #c62828;
+      --text-primary: #111111;
+      --text-secondary: #555555;
+      --text-muted: #999999;
+      --text-white: #ffffff;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.09);
+      --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.12);
+      --shadow-red: 0 8px 32px rgba(198, 40, 40, 0.28);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 32px;
+      --radius-full: 9999px;
+      --transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+      --font: "Cairo", sans-serif;
+      --navbar-h: 72px;
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      font-family: var(--font);
+      cursor: pointer;
+      border: none;
+      outline: none;
+    }
+
+    input,
+    textarea,
+    select {
+      font-family: var(--font);
+    }
+
+    /* ============================================================
+       SCROLLBAR
+    ============================================================ */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--surface);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary);
+      border-radius: var(--radius-full);
+    }
+
+    /* ============================================================
+       UTILITY
+    ============================================================ */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(198, 40, 40, 0.08);
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 560px;
+      line-height: 1.8;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 32px;
+      border-radius: var(--radius-full);
+      font-size: 0.97rem;
+      font-weight: 700;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: var(--shadow-red);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 36px rgba(198, 40, 40, 0.38);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--primary);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #fff;
+      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebe5a;
+      transform: translateY(-2px);
+    }
+
+    .btn-call {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: var(--shadow-red);
+    }
+
+    .btn-call:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    /* ============================================================
+       KEYFRAME ANIMATIONS
+    ============================================================ */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(1);
+        opacity: 0.8;
+      }
+
+      100% {
+        transform: scale(1.7);
+        opacity: 0;
+      }
+    }
+
+    @keyframes bounce-in {
+      0% {
+        transform: scale(0.7);
+        opacity: 0;
+      }
+
+      60% {
+        transform: scale(1.08);
+        opacity: 1;
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes slide-down {
+      from {
+        opacity: 0;
+        transform: translateY(-14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes hero-bg-pan {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    /* ============================================================
+       STICKY NAVBAR
+    ============================================================ */
+    .navbar {
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 0;
+      z-index: 1000;
+      height: var(--navbar-h);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid transparent;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: 24px;
+    }
+
+    /* Logo */
+    .navbar__logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .navbar__logo-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.3rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .navbar__logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .navbar__logo-text strong {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .navbar__logo-text span {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Nav links */
+    .navbar__nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .navbar__nav a {
+      position: relative;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .navbar__nav a::after {
+      content: "";
+      position: absolute;
+      bottom: 2px;
+      right: 14px;
+      left: 14px;
+      height: 2px;
+      background: var(--primary);
+      border-radius: var(--radius-full);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.25s ease;
+    }
+
+    .navbar__nav a:hover {
+      color: var(--primary);
+      background: rgba(198, 40, 40, 0.05);
+    }
+
+    .navbar__nav a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .navbar__nav a.active {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .navbar__nav a.active::after {
+      transform: scaleX(1);
+    }
+
+    /* Navbar CTA */
+    .navbar__cta {
+      flex-shrink: 0;
+    }
+
+    .navbar__cta .btn {
+      padding: 10px 22px;
+      font-size: 0.88rem;
+    }
+
+    /* Hamburger */
+    .navbar__hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      background: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+
+    .navbar__hamburger span {
+      display: block;
+      width: 24px;
+      height: 2.5px;
+      background: var(--text-primary);
+      border-radius: var(--radius-full);
+      transition: var(--transition);
+    }
+
+    .navbar__hamburger.open span:nth-child(1) {
+      transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .navbar__hamburger.open span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+
+    .navbar__hamburger.open span:nth-child(3) {
+      transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    /* Mobile menu */
+    .navbar__mobile-menu {
+      display: none;
+      position: fixed;
+      top: var(--navbar-h);
+      right: 0;
+      left: 0;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      padding: 20px 24px;
+      flex-direction: column;
+      gap: 4px;
+      z-index: 999;
+      animation: slide-down 0.25s ease;
+    }
+
+    .navbar__mobile-menu.open {
+      display: flex;
+    }
+
+    .navbar__mobile-menu a {
+      padding: 13px 16px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar__mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .navbar__mobile-menu a:hover,
+    .navbar__mobile-menu a.active {
+      color: var(--primary);
+      background: rgba(198, 40, 40, 0.05);
+    }
+
+    .navbar__mobile-menu .btn {
+      margin-top: 12px;
+      width: 100%;
+    }
+
+    /* ============================================================
+       HERO SECTION
+    ============================================================ */
+    .hero {
+      position: relative;
+      padding-top: calc(var(--navbar-h) + 80px);
+      padding-bottom: 100px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #fff 0%, #fff5f5 40%, #ffe8e8 100%);
+    }
+
+    .hero__bg-decor {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero__bg-decor::before {
+      content: "";
+      position: absolute;
+      top: -120px;
+      left: -120px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle,
+          rgba(198, 40, 40, 0.08) 0%,
+          transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero__bg-decor::after {
+      content: "";
+      position: absolute;
+      bottom: -80px;
+      right: -80px;
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle,
+          rgba(198, 40, 40, 0.06) 0%,
+          transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero__grid-pattern {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(198, 40, 40, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(198, 40, 40, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    .hero__content {
+      position: relative;
+      text-align: center;
+      animation: fadeInUp 0.7s ease both;
+    }
+
+    .hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(198, 40, 40, 0.08);
+      border: 1px solid rgba(198, 40, 40, 0.18);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 18px;
+      border-radius: var(--radius-full);
+      margin-bottom: 24px;
+      animation: fadeInUp 0.6s 0.1s ease both;
+    }
+
+    .hero__title {
+      font-size: clamp(2.6rem, 7vw, 4.4rem);
+      font-weight: 900;
+      color: var(--text-primary);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      animation: fadeInUp 0.6s 0.2s ease both;
+    }
+
+    .hero__title span {
+      color: var(--primary);
+    }
+
+    .hero__subtitle {
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+      font-weight: 600;
+      animation: fadeInUp 0.6s 0.3s ease both;
+    }
+
+    .hero__desc {
+      font-size: 1rem;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin: 0 auto 40px;
+      animation: fadeInUp 0.6s 0.4s ease both;
+    }
+
+    .hero__actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      animation: fadeInUp 0.6s 0.5s ease both;
+    }
+
+    /* ============================================================
+       CONTACT METHODS CARDS
+    ============================================================ */
+    .contact-methods {
+      padding: 80px 0;
+      background: var(--bg-soft);
+    }
+
+    .contact-methods__header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .contact-methods__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      transition: var(--transition);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-card::before {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      height: 3px;
+      background: var(--primary);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(198, 40, 40, 0.25);
+    }
+
+    .contact-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .contact-card__icon-wrap {
+      width: 68px;
+      height: 68px;
+      border-radius: var(--radius-md);
+      background: rgba(198, 40, 40, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      transition: var(--transition);
+    }
+
+    .contact-card:hover .contact-card__icon-wrap {
+      background: var(--primary);
+    }
+
+    .contact-card__icon {
+      font-size: 2rem;
+      transition: var(--transition);
+    }
+
+    .contact-card:hover .contact-card__icon {
+      filter: brightness(0) invert(1);
+    }
+
+    .contact-card__label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+    }
+
+    .contact-card__value {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+      direction: ltr;
+    }
+
+    .contact-card__sub {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .contact-card--whatsapp .contact-card__icon-wrap {
+      background: rgba(37, 211, 102, 0.1);
+    }
+
+    .contact-card--whatsapp:hover .contact-card__icon-wrap {
+      background: #25d366;
+    }
+
+    .contact-card--whatsapp::before {
+      background: #25d366;
+    }
+
+    /* ============================================================
+       CONTACT FORM SECTION
+    ============================================================ */
+    .contact-form-section {
+      padding: 90px 0;
+      background: var(--bg);
+    }
+
+    .contact-form-section__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    /* Left info panel */
+    .contact-form-info {
+      position: sticky;
+      top: calc(var(--navbar-h) + 30px);
+    }
+
+    .contact-form-info__title {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+      line-height: 1.35;
+    }
+
+    .contact-form-info__title span {
+      color: var(--primary);
+    }
+
+    .contact-form-info__desc {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 36px;
+      line-height: 1.8;
+    }
+
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 18px;
+      background: var(--bg-soft);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .info-item:hover {
+      border-color: rgba(198, 40, 40, 0.25);
+      background: rgba(198, 40, 40, 0.02);
+    }
+
+    .info-item__icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(198, 40, 40, 0.1);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .info-item__body strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+    }
+
+    .info-item__body span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Form card */
+    .form-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 44px 40px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-card__title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .form-card__subtitle {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    /* Form fields */
+    .form-group {
+      margin-bottom: 22px;
+      position: relative;
+    }
+
+    .form-group label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .form-group label .req {
+      color: var(--primary);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 14px 18px;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      font-size: 0.97rem;
+      font-family: var(--font);
+      color: var(--text-primary);
+      background: var(--bg-soft);
+      transition: var(--transition);
+      appearance: none;
+      -webkit-appearance: none;
+    }
+
+    .form-control::placeholder {
+      color: var(--text-muted);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(198, 40, 40, 0.1);
+    }
+
+    .form-control.error {
+      border-color: #e53935;
+      box-shadow: 0 0 0 4px rgba(229, 57, 53, 0.1);
+    }
+
+    .form-control.success {
+      border-color: #43a047;
+      box-shadow: 0 0 0 4px rgba(67, 160, 71, 0.1);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 130px;
+    }
+
+    select.form-control {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23999' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 16px center;
+      padding-left: 40px;
+    }
+
+    /* Error/success messages */
+    .field-error {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      color: #e53935;
+      font-weight: 600;
+      margin-top: 6px;
+      animation: fadeInUp 0.2s ease;
+    }
+
+    .field-error.show {
+      display: flex;
+    }
+
+    .field-success {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      color: #43a047;
+      font-weight: 600;
+      margin-top: 6px;
+      animation: fadeInUp 0.2s ease;
+    }
+
+    .field-success.show {
+      display: flex;
+    }
+
+    /* Submit button */
+    .form-submit {
+      width: 100%;
+      padding: 16px 32px;
+      border-radius: var(--radius-md);
+      font-size: 1.05rem;
+      font-weight: 800;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 8px;
+      box-shadow: var(--shadow-red);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .form-submit::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg,
+          rgba(255, 255, 255, 0.1),
+          transparent);
+    }
+
+    .form-submit:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 40px rgba(198, 40, 40, 0.38);
+    }
+
+    .form-submit:active {
+      transform: translateY(0);
+    }
+
+    .form-submit:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .form-submit .spinner {
+      display: none;
+      width: 22px;
+      height: 22px;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    .form-submit.loading .spinner {
+      display: block;
+    }
+
+    .form-submit.loading .btn-text {
+      display: none;
+    }
+
+    /* Success popup */
+    .success-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9000;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .success-overlay.show {
+      display: flex;
+    }
+
+    .success-popup {
+      background: #fff;
+      border-radius: var(--radius-xl);
+      padding: 48px 40px;
+      text-align: center;
+      max-width: 440px;
+      width: 100%;
+      box-shadow: var(--shadow-lg);
+      animation: bounce-in 0.4s ease;
+    }
+
+    .success-popup__icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #43a047, #66bb6a);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 2.4rem;
+    }
+
+    .success-popup__title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .success-popup__text {
+      font-size: 0.97rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    /* ============================================================
+       MAP SECTION
+    ============================================================ */
+    .map-section {
+      padding: 80px 0;
+      background: var(--bg-soft);
+    }
+
+    .map-section__header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .map-container {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow-md);
+      height: 420px;
+      position: relative;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .map-overlay-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 12px 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .map-overlay-badge span {
+      font-size: 1.4rem;
+    }
+
+    /* ============================================================
+       WORKING HOURS
+    ============================================================ */
+    .working-hours {
+      padding: 80px 0;
+      background: var(--bg);
+    }
+
+    .working-hours__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .working-hours__visual {
+      position: relative;
+      background: linear-gradient(135deg,
+          var(--primary) 0%,
+          var(--primary-dark) 100%);
+      border-radius: var(--radius-xl);
+      padding: 50px 40px;
+      color: #fff;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .working-hours__visual::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 220px;
+      height: 220px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+    }
+
+    .working-hours__visual::after {
+      content: "";
+      position: absolute;
+      bottom: -40px;
+      left: -40px;
+      width: 160px;
+      height: 160px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 50%;
+    }
+
+    .working-hours__clock {
+      font-size: 5rem;
+      margin-bottom: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .working-hours__visual h3 {
+      font-size: 1.7rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .working-hours__visual p {
+      font-size: 1rem;
+      opacity: 0.85;
+      position: relative;
+      z-index: 1;
+    }
+
+    .available-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: var(--radius-full);
+      padding: 7px 18px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-top: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .available-badge::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      background: #4caf50;
+      border-radius: 50%;
+      animation: pulse-ring 0.9s ease-out infinite alternate;
+    }
+
+    .hours-table {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hours-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      background: var(--bg-soft);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .hours-row:hover {
+      border-color: rgba(198, 40, 40, 0.25);
+      background: rgba(198, 40, 40, 0.02);
+    }
+
+    .hours-row__day {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+
+    .hours-row__time {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .hours-row__badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+    }
+
+    .hours-row__badge.open {
+      background: rgba(67, 160, 71, 0.1);
+      color: #43a047;
+    }
+
+    .hours-row__badge.all-day {
+      background: rgba(198, 40, 40, 0.1);
+      color: var(--primary);
+    }
+
+    /* ============================================================
+       QUICK CTA SECTION
+    ============================================================ */
+    .quick-cta {
+      padding: 90px 0;
+      background: linear-gradient(135deg,
+          var(--primary) 0%,
+          var(--primary-dark) 100%);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .quick-cta::before {
+      content: "";
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+    }
+
+    .quick-cta::after {
+      content: "";
+      position: absolute;
+      bottom: -80px;
+      left: -80px;
+      width: 320px;
+      height: 320px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+    }
+
+    .quick-cta__content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .quick-cta__tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      margin-bottom: 22px;
+    }
+
+    .quick-cta__title {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 14px;
+      line-height: 1.3;
+    }
+
+    .quick-cta__sub {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 40px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .quick-cta__btns {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .quick-cta__btns .btn-white {
+      background: #fff;
+      color: var(--primary);
+      font-weight: 800;
+      padding: 16px 36px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1rem;
+    }
+
+    .quick-cta__btns .btn-white:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .quick-cta__btns .btn-green {
+      background: #25d366;
+      color: #fff;
+      font-weight: 800;
+      padding: 16px 36px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.35);
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1rem;
+    }
+
+    .quick-cta__btns .btn-green:hover {
+      transform: translateY(-3px);
+      background: #1ebe5a;
+    }
+
+    /* ============================================================
+       FAQ SECTION
+    ============================================================ */
+    .faq {
+      padding: 80px 0;
+      background: var(--bg-soft);
+    }
+
+    .faq__header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .faq__list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-item.open {
+      border-color: rgba(198, 40, 40, 0.3);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 26px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: right;
+      font-family: var(--font);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      transition: var(--transition);
+    }
+
+    .faq-trigger:hover {
+      color: var(--primary);
+    }
+
+    .faq-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(198, 40, 40, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.1rem;
+      color: var(--primary);
+      transition: var(--transition);
+    }
+
+    .faq-item.open .faq-icon {
+      background: var(--primary);
+      color: #fff;
+      transform: rotate(45deg);
+    }
+
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      transition:
+        max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        padding 0.3s ease;
+    }
+
+    .faq-body.open {
+      max-height: 300px;
+    }
+
+    .faq-body__inner {
+      padding: 0 26px 22px;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    .footer {
+      background: #111;
+      color: rgba(255, 255, 255, 0.7);
+      padding: 64px 0 0;
+    }
+
+    .footer__grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer__brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .footer__brand-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+    .footer__brand-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .footer__brand-desc {
+      font-size: 0.88rem;
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .footer__socials {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: var(--transition);
+    }
+
+    .social-btn:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    .footer__col-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .footer__links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer__links a {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.55);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .footer__links a::before {
+      content: "→";
+      color: var(--primary);
+      font-size: 0.75rem;
+    }
+
+    .footer__links a:hover {
+      color: #fff;
+      padding-right: 4px;
+    }
+
+    .footer__contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+
+    .footer__contact-item span:first-child {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .footer__bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer__bottom p {
+      font-size: 0.82rem;
+    }
+
+    .footer__bottom-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer__bottom-links a {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.45);
+      transition: color 0.2s;
+    }
+
+    .footer__bottom-links a:hover {
+      color: #fff;
+    }
+
+    /* ============================================================
+       FLOATING BUTTONS
+    ============================================================ */
+    .floating-btns {
+      position: fixed;
+      bottom: 90px;
+      left: 24px;
+      z-index: 800;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .float-btn {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+      position: relative;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .float-btn:hover {
+      transform: scale(1.12);
+    }
+
+    .float-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      animation: pulse-ring 1.4s ease-out infinite;
+    }
+
+    .float-btn.whatsapp {
+      background: #25d366;
+      color: #fff;
+    }
+
+    .float-btn.whatsapp::before {
+      border: 3px solid rgba(37, 211, 102, 0.5);
+    }
+
+    .float-btn.call {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .float-btn.call::before {
+      border: 3px solid rgba(198, 40, 40, 0.4);
+      animation-delay: 0.7s;
+    }
+
+    .float-btn__tooltip {
+      position: absolute;
+      left: calc(100% + 12px);
+      top: 50%;
+      transform: translateY(-50%);
+      background: #333;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+
+    .float-btn:hover .float-btn__tooltip {
+      opacity: 1;
+    }
+
+    /* Scroll to top */
+    .scroll-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--text-primary);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 799;
+    }
+
+    .scroll-top.show {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .scroll-top:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    /* ============================================================
+       MOBILE STICKY BOTTOM BAR
+    ============================================================ */
+    .mobile-cta-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      z-index: 700;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      gap: 10px;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .mobile-cta-bar a {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.95rem;
+      font-weight: 800;
+      transition: var(--transition);
+    }
+
+    .mobile-cta-bar .m-call {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .mobile-cta-bar .m-whatsapp {
+      background: #25d366;
+      color: #fff;
+    }
+
+    /* ============================================================
+       SCROLL ANIMATIONS
+    ============================================================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    /* ============================================================
+       RESPONSIVE — TABLET
+    ============================================================ */
+    @media (max-width: 1024px) {
+      .contact-methods__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-form-section__inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .contact-form-info {
+        position: static;
+      }
+
+      .working-hours__inner {
+        grid-template-columns: 1fr;
+      }
+
+      .footer__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* ============================================================
+       RESPONSIVE — MOBILE
+    ============================================================ */
+    @media (max-width: 768px) {
+      :root {
+        --navbar-h: 64px;
+      }
+
+      .navbar__nav,
+      .navbar__cta {
+        display: none;
+      }
+
+      .navbar__hamburger {
+        display: flex;
+      }
+
+      .hero {
+        padding-top: calc(var(--navbar-h) + 50px);
+        padding-bottom: 70px;
+      }
+
+      .hero__actions {
+        gap: 10px;
+      }
+
+      .hero__actions .btn {
+        flex: 1;
+        min-width: 140px;
+        justify-content: center;
+      }
+
+      .contact-methods__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .contact-card {
+        padding: 22px 16px;
+      }
+
+      .form-card {
+        padding: 28px 20px;
+      }
+
+      .map-container {
+        height: 280px;
+      }
+
+      .working-hours__visual {
+        padding: 36px 24px;
+      }
+
+      .footer__grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .footer__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .floating-btns {
+        bottom: 80px;
+        left: 16px;
+      }
+
+      .float-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+      }
+
+      .float-btn__tooltip {
+        display: none;
+      }
+
+      .scroll-top {
+        right: 16px;
+        bottom: 75px;
+      }
+
+      .mobile-cta-bar {
+        display: flex;
+      }
+
+      body {
+        padding-bottom: 70px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .contact-methods__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .contact-card__value {
+        font-size: 0.9rem;
+      }
+
+      .quick-cta__btns {
+        flex-direction: column;
+      }
+
+      .quick-cta__btns a,
+      .quick-cta__btns button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ============================================================
+       STICKY NAVBAR
+  ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="القائمة الرئيسية">
+    <div class="container">
+      <div class="navbar__inner">
+        <!-- Logo -->
+        <a href="index.html" class="navbar__logo" aria-label="الصفحة الرئيسية">
+          <img src="asstes/img/logo.webp" alt="صيانة كريازي" class="site-logo"
+            style="width: 48px; height: 48px; object-fit: contain" />
+          <div class="navbar__logo-text">
+          <strong>فيوتشر هوم</strong>
+          <span>مركز صيانة متخصص (بعد الضمان)</span>
+        </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <ul class="navbar__nav" role="list">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="repair.html">طلب صيانة</a></li>
+          <li>
+            <a href="contact.html" class="active" aria-current="page">اتصل بنا</a>
+          </li>
+        </ul>
+
+        <!-- CTA -->
+        <div class="navbar__cta">
+          <a href="repair.html" class="btn btn-primary">
+            <span>🔧</span> احجز صيانة فورية
+          </a>
+        </div>
+
+        <!-- Hamburger -->
+        <button class="navbar__hamburger" id="hamburger" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="navbar__mobile-menu" id="mobileMenu" role="dialog" aria-label="القائمة المتنقلة">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="services.html">⚙️ الخدمات</a>
+    <a href="about.html">👥 من نحن</a>
+    <a href="repair.html">🔧 طلب صيانة</a>
+    <a href="contact.html" class="active">📞 اتصل بنا</a>
+    <a href="repair.html" class="btn btn-primary" style="margin-top: 8px">احجز صيانة فورية</a>
+  </div>
+
+  <main id="main-content">
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg-decor"></div>
+      <div class="hero__grid-pattern"></div>
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">تواصل مع <span>فيوتشر هوم</span></h1>
+          <p class="hero__subtitle">خبراء صيانة أجهزة كريازي (ما بعد الضمان)</p>
+          <p class="hero__desc">
+            تواصل معنا الآن للحصول على خدمة صيانة في منزلك بكل احترافية لأجهزة
+            كريازي — متخصصون في خدمة ما بعد الضمان.
+          </p>
+          <div class="hero__actions">
+            <a href="tel:01014709207" class="btn btn-primary">
+              <span>📞</span> اتصل الآن
+            </a>
+            <a href="https://wa.me/201014709207" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <span>💬</span> واتساب مباشر
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT METHODS CARDS
+    ============================================================ -->
+    <section class="contact-methods" aria-labelledby="methods-title">
+      <div class="container">
+        <div class="contact-methods__header reveal">
+          <div class="section-tag">📱 طرق التواصل</div>
+          <h2 class="section-title" id="methods-title">
+            تواصل معنا بالطريقة الأنسب لك
+          </h2>
+          <p class="section-subtitle">
+            نوفر لك متعدد قنوات التواصل لضمان راحتك والحصول على خدمة سريعة.
+          </p>
+        </div>
+        <div class="contact-methods__grid">
+          <!-- Phone -->
+          <a href="tel:01014709207" class="contact-card reveal reveal-delay-1" aria-label="اتصل بنا هاتفياً">
+            <div class="contact-card__icon-wrap">
+              <span class="contact-card__icon">📞</span>
+            </div>
+            <div class="contact-card__label">اتصل بنا</div>
+            <div class="contact-card__value">01014709207</div>
+            <div class="contact-card__sub">متاح 24 ساعة / 7 أيام</div>
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/201014709207" target="_blank" rel="noopener"
+            class="contact-card contact-card--whatsapp reveal reveal-delay-2" aria-label="تواصل عبر واتساب">
+            <div class="contact-card__icon-wrap">
+              <span class="contact-card__icon">💬</span>
+            </div>
+            <div class="contact-card__label">واتساب</div>
+            <div class="contact-card__value">01014709207</div>
+            <div class="contact-card__sub">رد فوري — رسائل ومكالمات</div>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:info@kiriazi-service.com" class="contact-card reveal reveal-delay-3"
+            aria-label="راسلنا عبر البريد الإلكتروني">
+            <div class="contact-card__icon-wrap">
+              <span class="contact-card__icon">📧</span>
+            </div>
+            <div class="contact-card__label">البريد الإلكتروني</div>
+            <div class="contact-card__value" style="font-size: 0.9rem">
+              info@kiriazi-service.com
+            </div>
+            <div class="contact-card__sub">رد خلال ساعة واحدة</div>
+          </a>
+
+          <!-- Address -->
+          <div class="contact-card reveal reveal-delay-4" aria-label="عنواننا">
+            <div class="contact-card__icon-wrap">
+              <span class="contact-card__icon">📍</span>
+            </div>
+            <div class="contact-card__label">العنوان</div>
+            <div class="contact-card__value" style="font-size: 0.92rem">
+              القاهرة، مصر
+            </div>
+            <div class="contact-card__sub">نصل إلى جميع المحافظات</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT FORM SECTION
+    ============================================================ -->
+    <section class="contact-form-section" aria-labelledby="form-title">
+      <div class="container">
+        <div class="contact-form-section__inner">
+          <!-- Info Panel -->
+          <div class="contact-form-info reveal">
+            <div class="section-tag">✉️ أرسل طلبك</div>
+            <h2 class="contact-form-info__title" id="form-title">
+              أخبرنا بمشكلتك<br />
+              وسنصلها <span>فورًا</span>
+            </h2>
+            <p class="contact-form-info__desc">
+              املأ النموذج بتفاصيل الجهاز ومشكلته وسيتواصل معك أحد خبرائنا
+              خلال أقل من 30 دقيقة لتحديد موعد الصيانة.
+            </p>
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-item__icon">⚡</div>
+                <div class="info-item__body">
+                  <strong>رد سريع جداً</strong>
+                  <span>نتصل بك خلال 30 دقيقة من استلام الطلب</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-item__icon">🏠</div>
+                <div class="info-item__body">
+                  <strong>خدمة منزلية</strong>
+                  <span>يصلك الفني في نفس اليوم — بدون تعقيدات</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-item__icon">🛡️</div>
+                <div class="info-item__body">
+                  <strong>ضمان الإصلاح</strong>
+                  <span>جميع إصلاحاتنا مضمونة لمدة 3 أشهر كاملة</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-item__icon">💰</div>
+                <div class="info-item__body">
+                  <strong>أسعار شفافة</strong>
+                  <span>تعرف على التكلفة قبل بدء الإصلاح — لا مفاجآت</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Card -->
+          <div class="form-card reveal reveal-delay-2">
+            <div class="form-card__title">📋 نموذج طلب الصيانة</div>
+            <div class="form-card__subtitle">
+              أرسل طلبك الآن وسنتواصل معك فوراً
+            </div>
+
+            <form id="contactForm" novalidate aria-label="نموذج التواصل">
+              <!-- الاسم -->
+              <div class="form-group">
+                <label for="fullName">
+                  👤 الاسم الكامل
+                  <span class="req" aria-hidden="true">*</span>
+                </label>
+                <input type="text" id="fullName" name="fullName" class="form-control" placeholder="أدخل اسمك الكامل..."
+                  autocomplete="name" required aria-required="true" aria-describedby="fullName-error" />
+                <div class="field-error" id="fullName-error" role="alert" aria-live="polite">
+                  ⚠️ يرجى إدخال الاسم الكامل
+                </div>
+              </div>
+
+              <!-- رقم الهاتف -->
+              <div class="form-group">
+                <label for="phone">
+                  📱 رقم الهاتف <span class="req" aria-hidden="true">*</span>
+                </label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="01xxxxxxxxx"
+                  autocomplete="tel" required aria-required="true" aria-describedby="phone-error phone-success"
+                  dir="ltr" />
+                <div class="field-error" id="phone-error" role="alert" aria-live="polite">
+                  ⚠️ يرجى إدخال رقم هاتف مصري صحيح (01xxxxxxxxx)
+                </div>
+                <div class="field-success" id="phone-success">
+                  ✅ رقم الهاتف صحيح
+                </div>
+              </div>
+
+              <!-- نوع الجهاز -->
+              <div class="form-group">
+                <label for="deviceType">
+                  🔧 نوع الجهاز <span class="req" aria-hidden="true">*</span>
+                </label>
+                <select id="deviceType" name="deviceType" class="form-control" required aria-required="true"
+                  aria-describedby="deviceType-error">
+                  <option value="" disabled selected>
+                    اختر نوع الجهاز...
+                  </option>
+                  <option value="fridge">ثلاجة / براد</option>
+                  <option value="washing">غسالة ملابس</option>
+                  <option value="ac">تكييف هواء</option>
+                  <option value="freezer">فريزر</option>
+                  <option value="dishwasher">غسالة أطباق</option>
+                  <option value="oven">فرن / بوتاجاز</option>
+                  <option value="dryer">مجفف ملابس</option>
+                  <option value="other">جهاز آخر</option>
+                </select>
+                <div class="field-error" id="deviceType-error" role="alert" aria-live="polite">
+                  ⚠️ يرجى اختيار نوع الجهاز
+                </div>
+              </div>
+
+              <!-- وصف المشكلة -->
+              <div class="form-group">
+                <label for="problem">
+                  📝 وصف المشكلة <span class="req" aria-hidden="true">*</span>
+                </label>
+                <textarea id="problem" name="problem" class="form-control"
+                  placeholder="اشرح المشكلة بالتفصيل... (مثال: الثلاجة لا تبرد، صوت غريب، لا تعمل...)" required
+                  aria-required="true" aria-describedby="problem-error" rows="5"></textarea>
+                <div class="field-error" id="problem-error" role="alert" aria-live="polite">
+                  ⚠️ يرجى وصف المشكلة (10 أحرف على الأقل)
+                </div>
+              </div>
+
+              <!-- زر الإرسال -->
+              <button type="submit" class="form-submit" id="submitBtn" aria-label="إرسال طلب الصيانة">
+                <div class="spinner" aria-hidden="true"></div>
+                <span class="btn-text">🚀 إرسال الطلب الآن</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SUCCESS OVERLAY
+    ============================================================ -->
+    <div class="success-overlay" id="successOverlay" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <div class="success-popup">
+        <div class="success-popup__icon">✅</div>
+        <h3 class="success-popup__title" id="popup-title">
+          تم إرسال طلبك بنجاح!
+        </h3>
+        <p class="success-popup__text">
+          شكراً لك! سيتواصل معك أحد خبرائنا خلال
+          <strong>30 دقيقة</strong> لتأكيد الموعد وتفاصيل الصيانة.
+        </p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap">
+          <a href="tel:01014709207" class="btn btn-primary" style="flex: 1">
+            📞 اتصل بنا الآن
+          </a>
+          <button onclick="closeSuccess()" class="btn btn-outline" style="flex: 1">
+            حسناً، شكراً
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         MAP SECTION
+    ============================================================ -->
+    <section class="map-section" aria-labelledby="map-title">
+      <div class="container">
+        <div class="map-section__header reveal">
+          <div class="section-tag">📍 موقعنا</div>
+          <h2 class="section-title" id="map-title">نخدم جميع مناطق مصر</h2>
+          <p class="section-subtitle">
+            نصلك في أي مكان — القاهرة الكبرى والمحافظات الرئيسية.
+          </p>
+        </div>
+        <div class="map-container reveal">
+          <!-- Google Maps embed placeholder — replace src with your real embed -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.9558534577!2d31.2357!3d30.0444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzM5LjgiTiAzMcKwMTQnMDguNSJF!5e0!3m2!1sar!2seg!4v1234567890"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="موقع صيانة كريازي على الخريطة"></iframe>
+          <div class="map-overlay-badge">
+            <span>📍</span>
+            فيوتشر هوم — صيانة كريازي — القاهرة
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WORKING HOURS
+    ============================================================ -->
+    <section class="working-hours" aria-labelledby="hours-title">
+      <div class="container">
+        <div class="working-hours__inner">
+          <!-- Visual -->
+          <div class="working-hours__visual reveal">
+            <div class="working-hours__clock">🕐</div>
+            <h3>متاحون دائماً لخدمتك</h3>
+            <p>
+              فريقنا جاهز للرد على مدار الساعة طوال أيام الأسبوع. لا تتردد في
+              التواصل معنا في أي وقت.
+            </p>
+            <div class="available-badge">متاح الآن</div>
+          </div>
+
+          <!-- Hours Table -->
+          <div class="reveal reveal-delay-2">
+            <div class="section-tag">🗓️ مواعيد العمل</div>
+            <h2 class="section-title" id="hours-title">أوقات الخدمة</h2>
+            <p class="section-subtitle" style="margin-bottom: 28px">
+              نستقبل طلباتكم على مدار الساعة — الزيارات المنزلية خلال أوقات
+              العمل.
+            </p>
+            <div class="hours-table">
+              <div class="hours-row">
+                <span class="hours-row__day">الأحد – الخميس</span>
+                <span class="hours-row__time">8:00 ص — 10:00 م</span>
+                <span class="hours-row__badge open">مفتوح</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">الجمعة</span>
+                <span class="hours-row__time">10:00 ص — 8:00 م</span>
+                <span class="hours-row__badge open">مفتوح</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">السبت</span>
+                <span class="hours-row__time">9:00 ص — 9:00 م</span>
+                <span class="hours-row__badge open">مفتوح</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">طوارئ (24/7)</span>
+                <span class="hours-row__time">على مدار الساعة</span>
+                <span class="hours-row__badge all-day">متاح دائماً</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         QUICK CTA SECTION
+    ============================================================ -->
+    <section class="quick-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="quick-cta__content reveal">
+          <div class="quick-cta__tag">🚀 تواصل الآن</div>
+          <h2 class="quick-cta__title" id="cta-title">
+            تواصل معنا الآن<br />وسنساعدك فورًا
+          </h2>
+          <p class="quick-cta__sub">
+            لا تدع عطل الجهاز يعطل يومك — خبراؤنا جاهزون ويصلونك في نفس اليوم.
+          </p>
+          <div class="quick-cta__btns">
+            <a href="tel:01014709207" class="btn-white">
+              📞 اتصل بنا مباشرة
+            </a>
+            <a href="https://wa.me/201014709207?text=مرحباً،%20أريد%20طلب%20صيانة%20كريازي" target="_blank"
+              rel="noopener" class="btn-green">
+              💬 واتساب — رد فوري
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ SECTION
+    ============================================================ -->
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq__header reveal">
+          <div class="section-tag">❓ أسئلة شائعة</div>
+          <h2 class="section-title" id="faq-title">أسئلة تهمك</h2>
+          <p class="section-subtitle">
+            إجابات سريعة على أكثر ما يسأل عنه عملاؤنا.
+          </p>
+        </div>
+        <div class="faq__list" role="list">
+          <div class="faq-item reveal reveal-delay-1" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-body-1">
+              <span>هل الخدمة منزلية أم يجب إحضار الجهاز؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-body-1" aria-hidden="true">
+              <div class="faq-body__inner">
+                نعم، الخدمة منزلية بالكامل. يصل إليك الفني المتخصص في منزلك
+                ويُجري الإصلاح في نفس المكان دون الحاجة إلى نقل الجهاز. نوفر
+                هذا لراحتك التامة وتوفير وقتك وجهدك.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-2" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-body-2">
+              <span>كم من الوقت تستغرق عملية الصيانة؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-body-2" aria-hidden="true">
+              <div class="faq-body__inner">
+                تتراوح معظم عمليات الصيانة بين 30 دقيقة إلى ساعتين حسب نوع
+                المشكلة. الأعطال البسيطة تُصلح فورًا، بينما بعض الحالات التي
+                تحتاج قطع غيار قد تتطلب يوم عمل واحد فقط.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-3" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-body-3">
+              <span>هل يوجد ضمان على الإصلاح؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-body-3" aria-hidden="true">
+              <div class="faq-body__inner">
+                نعم، جميع إصلاحاتنا مضمونة لمدة 3 أشهر كاملة على قطع الغيار
+                والعمالة. في حالة تكرار نفس المشكلة خلال فترة الضمان، نعالجها
+                مجانًا تمامًا.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-4" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-body-4">
+              <span>ما هي أسعار الصيانة وكيف يتم الدفع؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-body-4" aria-hidden="true">
+              <div class="faq-body__inner">
+                نُبلغك بالتكلفة الكاملة قبل بدء الإصلاح — لا توجد أي رسوم خفية
+                أو مفاجآت. الدفع يكون بعد الانتهاء من الإصلاح وتأكدك من صلاح
+                الجهاز، نقدًا أو بالمحفظة الإلكترونية.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-1" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-body-5">
+              <span>هل تعملون في الإجازات والأعياد؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-body-5" aria-hidden="true">
+              <div class="faq-body__inner">
+                نعم، نعمل طوال أيام السنة بما فيها الإجازات الرسمية والأعياد.
+                نفهم أن أعطال الأجهزة لا تختار وقتًا مناسبًا، لذلك فريقنا جاهز
+                دائمًا لخدمتك.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div>
+          <div class="footer__brand-logo">
+            <img src="asstes/img/logo.webp" alt="فيوتشر هوم" class="site-logo"
+              style="width: 48px; height: 48px; object-fit: contain" />
+            <span class="footer__brand-name">فيوتشر هوم للصيانة</span>
+          </div>
+          <p class="footer__brand-desc">
+            مركز صيانة مستقل متخصص في أجهزة كريازي — نقدم خدمة احترافية وسريعة مع ضمان
+            على جميع الإصلاحات. متواجدون على مدار الساعة لخدمتكم.
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="social-btn" aria-label="فيسبوك">📘</a>
+            <a href="#" class="social-btn" aria-label="واتساب">💬</a>
+            <a href="#" class="social-btn" aria-label="يوتيوب">📺</a>
+            <a href="#" class="social-btn" aria-label="إنستغرام">📷</a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <div class="footer__col-title">روابط سريعة</div>
+          <ul class="footer__links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="repair.html">طلب صيانة</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="ethics.html"> اخلاء المسؤولية</a></li>
+            <li><a href="privacy.html"> سياسة الخصوصية</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <div class="footer__col-title">خدماتنا</div>
+          <ul class="footer__links">
+            <li><a href="services.html">صيانة ثلاجات</a></li>
+            <li><a href="services.html">صيانة غسالات</a></li>
+            <li><a href="services.html">صيانة تكييفات</a></li>
+            <li><a href="services.html">صيانة فريزرات</a></li>
+            <li><a href="services.html">صيانة بوتاجازات</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <div class="footer__col-title">تواصل معنا</div>
+          <div class="footer__contact-item">
+            <span>📞</span>
+            <a href="tel:01014709207" style="color: rgba(255, 255, 255, 0.7); transition: 0.2s"
+              onmouseover="this.style.color = '#fff'"
+              onmouseout="this.style.color = 'rgba(255,255,255,.7)'">01014709207</a>
+          </div>
+          <div class="footer__contact-item">
+            <span>💬</span>
+            <a href="https://wa.me/201014709207" target="_blank" rel="noopener"
+              style="color: rgba(255, 255, 255, 0.7); transition: 0.2s" onmouseover="this.style.color = '#fff'"
+              onmouseout="this.style.color = 'rgba(255,255,255,.7)'">واتساب — رد فوري</a>
+          </div>
+          <div class="footer__contact-item">
+            <span>📧</span>
+            <a href="mailto:info@kiriazi-service.com" style="color: rgba(255, 255, 255, 0.7); transition: 0.2s"
+              onmouseover="this.style.color = '#fff'"
+              onmouseout="this.style.color = 'rgba(255,255,255,.7)'">info@kiriazi-service.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <span>📍</span>
+            <span>القاهرة، جمهورية مصر العربية</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer__bottom">
+        <p>© 2024 فيوتشر هوم — جميع الحقوق محفوظة
+          <br>
+          <small style="opacity: 0.5; font-size: 0.7rem;">مركز صيانة متخصص في صيانة أجهزة كريازي المنزلية بعد انتهاء الضمان، مع تقديم خدمات صيانة وإصلاح لجميع الأجهزة المنزلية بمهنية عالية.</small>
+        </p>
+        <div class="footer__bottom-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+          <a href="#">خريطة الموقع</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       FLOATING BUTTONS
+  ============================================================ -->
+  <div class="floating-btns" aria-label="أزرار التواصل السريع">
+    <a href="https://wa.me/201014709207?text=مرحباً،%20أريد%20طلب%20صيانة%20كريازي" class="float-btn whatsapp"
+      target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+      💬
+      <span class="float-btn__tooltip">واتساب — رد فوري</span>
+    </a>
+
+    <a href="tel:01014709207" class="float-btn call" aria-label="اتصل بنا الآن">
+      📞
+      <span class="float-btn__tooltip">اتصل الآن</span>
+    </a>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="العودة لأعلى الصفحة">
+    ↑
+  </button>
+
+  <!-- ============================================================
+       MOBILE STICKY BOTTOM BAR
+  ============================================================ -->
+  <div class="mobile-cta-bar" aria-label="أزرار التواصل للجوال">
+    <a href="tel:01014709207" class="m-call">📞 اتصل الآن</a>
+    <a href="https://wa.me/201014709207" target="_blank" rel="noopener" class="m-whatsapp">💬 واتساب</a>
+  </div>
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    "use strict";
+
+    /* ===================================
+     NAVBAR: scroll effect + hamburger
+  =================================== */
+    const navbar = document.getElementById("navbar");
+    const hamburger = document.getElementById("hamburger");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    // Scroll effect
+    const handleScroll = () => {
+      navbar.classList.toggle("scrolled", window.scrollY > 20);
+      document
+        .getElementById("scrollTop")
+        .classList.toggle("show", window.scrollY > 400);
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+
+    // Hamburger toggle
+    hamburger.addEventListener("click", () => {
+      const isOpen = hamburger.classList.toggle("open");
+      mobileMenu.classList.toggle("open", isOpen);
+      hamburger.setAttribute("aria-expanded", String(isOpen));
+      document.body.style.overflow = isOpen ? "hidden" : "";
+    });
+
+    // Close menu on outside click
+    document.addEventListener("click", (e) => {
+      if (!navbar.contains(e.target) && !mobileMenu.contains(e.target)) {
+        hamburger.classList.remove("open");
+        mobileMenu.classList.remove("open");
+        hamburger.setAttribute("aria-expanded", "false");
+        document.body.style.overflow = "";
+      }
+    });
+
+    /* ===================================
+     SCROLL TO TOP
+  =================================== */
+    document.getElementById("scrollTop").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    /* ===================================
+     SMOOTH SCROLL for anchor links
+  =================================== */
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener("click", (e) => {
+        const target = document.querySelector(anchor.getAttribute("href"));
+        if (target) {
+          e.preventDefault();
+          const offset =
+            parseInt(
+              getComputedStyle(document.documentElement).getPropertyValue(
+                "--navbar-h",
+              ),
+              10,
+            ) + 16;
+          const top =
+            target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: "smooth" });
+        }
+      });
+    });
+
+    /* ===================================
+     SCROLL REVEAL ANIMATIONS
+  =================================== */
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 },
+    );
+
+    document
+      .querySelectorAll(".reveal")
+      .forEach((el) => revealObserver.observe(el));
+
+    /* ===================================
+     FAQ ACCORDION
+  =================================== */
+    document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const item = trigger.closest(".faq-item");
+        const body = item.querySelector(".faq-body");
+        const isOpen = item.classList.contains("open");
+
+        // Close all open items
+        document.querySelectorAll(".faq-item.open").forEach((openItem) => {
+          openItem.classList.remove("open");
+          openItem.querySelector(".faq-body").classList.remove("open");
+          openItem
+            .querySelector(".faq-trigger")
+            .setAttribute("aria-expanded", "false");
+          openItem
+            .querySelector(".faq-body")
+            .setAttribute("aria-hidden", "true");
+        });
+
+        // Open clicked if it was closed
+        if (!isOpen) {
+          item.classList.add("open");
+          body.classList.add("open");
+          trigger.setAttribute("aria-expanded", "true");
+          body.setAttribute("aria-hidden", "false");
+        }
+      });
+    });
+
+    /* ===================================
+     FORM VALIDATION & SUBMISSION
+  =================================== */
+    const form = document.getElementById("contactForm");
+    const submitBtn = document.getElementById("submitBtn");
+
+    // Helper: show/hide field errors
+    const showError = (id, msg) => {
+      const el = document.getElementById(id + "-error");
+      const input = document.getElementById(id);
+      if (el) {
+        el.textContent = msg || el.textContent;
+        el.classList.add("show");
+      }
+      if (input) {
+        input.classList.add("error");
+        input.classList.remove("success");
+      }
+    };
+    const clearError = (id) => {
+      const el = document.getElementById(id + "-error");
+      const input = document.getElementById(id);
+      if (el) el.classList.remove("show");
+      if (input) input.classList.remove("error");
+    };
+    const showSuccess = (id) => {
+      const el = document.getElementById(id + "-success");
+      const input = document.getElementById(id);
+      if (el) el.classList.add("show");
+      if (input) {
+        input.classList.add("success");
+        input.classList.remove("error");
+      }
+    };
+    const hideSuccess = (id) => {
+      const el = document.getElementById(id + "-success");
+      if (el) el.classList.remove("show");
+    };
+
+    // Validators
+    const validators = {
+      fullName: (val) => {
+        if (!val.trim()) return "يرجى إدخال الاسم الكامل";
+        if (val.trim().length < 3)
+          return "الاسم يجب أن يكون 3 أحرف على الأقل";
+        return null;
+      },
+      phone: (val) => {
+        const clean = val.replace(/\s|-/g, "");
+        const egyptPattern = /^(01)[0-9]{9}$/;
+        if (!clean) return "يرجى إدخال رقم الهاتف";
+        if (!egyptPattern.test(clean))
+          return "يرجى إدخال رقم هاتف مصري صحيح (01xxxxxxxxx)";
+        return null;
+      },
+      deviceType: (val) => {
+        if (!val) return "يرجى اختيار نوع الجهاز";
+        return null;
+      },
+      problem: (val) => {
+        if (!val.trim()) return "يرجى وصف المشكلة";
+        if (val.trim().length < 10)
+          return "يرجى كتابة وصف أكثر تفصيلًا (10 أحرف على الأقل)";
+        return null;
+      },
+    };
+
+    // Live validation on blur
+    ["fullName", "phone", "deviceType", "problem"].forEach((fieldId) => {
+      const el = document.getElementById(fieldId);
+      if (!el) return;
+      el.addEventListener("blur", () => {
+        const err = validators[fieldId](el.value);
+        if (err) {
+          showError(fieldId, err);
+          hideSuccess(fieldId);
+        } else {
+          clearError(fieldId);
+          if (fieldId === "phone") showSuccess(fieldId);
+        }
+      });
+      el.addEventListener("input", () => {
+        if (el.classList.contains("error")) {
+          const err = validators[fieldId](el.value);
+          if (!err) {
+            clearError(fieldId);
+            if (fieldId === "phone") showSuccess(fieldId);
+          }
+        }
+      });
+    });
+
+    // Form submit
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      // Validate all fields
+      let hasError = false;
+      ["fullName", "phone", "deviceType", "problem"].forEach((fieldId) => {
+        const el = document.getElementById(fieldId);
+        const err = validators[fieldId](el.value);
+        if (err) {
+          showError(fieldId, err);
+          hasError = true;
+        } else {
+          clearError(fieldId);
+        }
+      });
+
+      if (hasError) {
+        // Scroll to first error
+        const firstError = form.querySelector(".form-control.error");
+        if (firstError) {
+          firstError.scrollIntoView({ behavior: "smooth", block: "center" });
+          firstError.focus();
+        }
+        return;
+      }
+
+      // Loading state
+      submitBtn.classList.add("loading");
+      submitBtn.disabled = true;
+
+      // Simulate API call — replace with real fetch()
+      await new Promise((resolve) => setTimeout(resolve, 1800));
+
+      // Show success
+      submitBtn.classList.remove("loading");
+      submitBtn.disabled = false;
+      showSuccessPopup();
+      form.reset();
+      ["fullName", "phone", "deviceType", "problem"].forEach((id) => {
+        clearError(id);
+        hideSuccess(id);
+        const el = document.getElementById(id);
+        if (el) el.classList.remove("success");
+      });
+    });
+
+    /* ===================================
+     SUCCESS POPUP
+  =================================== */
+    const overlay = document.getElementById("successOverlay");
+
+    function showSuccessPopup() {
+      overlay.classList.add("show");
+      overlay.focus();
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeSuccess() {
+      overlay.classList.remove("show");
+      document.body.style.overflow = "";
+    }
+
+    // Close on backdrop click
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) closeSuccess();
+    });
+
+    // Close on ESC key
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && overlay.classList.contains("show"))
+        closeSuccess();
+    });
+
+    /* ===================================
+     CONTACT CARDS: open links properly
+  =================================== */
+    document.querySelectorAll(".contact-card[href]").forEach((card) => {
+      card.addEventListener("click", () => {
+        // href already handled by <a> — no extra logic needed
+      });
+    });
+
+    /* ===================================
+     PERFORMANCE: lazy images (future)
+  =================================== */
+    if ("loading" in HTMLImageElement.prototype) {
+      document.querySelectorAll("img[data-src]").forEach((img) => {
+        img.src = img.dataset.src;
+      });
+    } else {
+      // Fallback for older browsers — IntersectionObserver
+      const imgObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const img = entry.target;
+            img.src = img.dataset.src;
+            imgObserver.unobserve(img);
+          }
+        });
+      });
+      document
+        .querySelectorAll("img[data-src]")
+        .forEach((img) => imgObserver.observe(img));
+    }
+  </script>
+</body>
+
+</html>

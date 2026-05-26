@@ -1,0 +1,3730 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="احجز طلب صيانة أجهزة كريازي الآن من مركز فيوتشر هوم. متخصصون في خدمة ما بعد الضمان، فريقنا يصلك في أسرع وقت بضمان شامل." />
+  <meta name="keywords" content="طلب صيانة كريازي, حجز صيانة, صيانة ثلاجة, صيانة غسالة, صيانة ديب فريزر, خدمة منزلية" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="احجز طلب صيانة — مركز صيانة فيوتشر هوم" />
+  <meta property="og:description" content="مركز صيانة متخصص في صيانة أجهزة كريازي المنزلية بعد انتهاء الضمان، مع تقديم خدمات صيانة وإصلاح لجميع الأجهزة المنزلية بمهنية عالية." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_EG" />
+  <title>طلب صيانة — مركز صيانة فيوتشر هوم</title>
+
+  <!-- Google Fonts: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       CSS CUSTOM PROPERTIES — KIRIAZI DESIGN SYSTEM
+    ============================================================ */
+    :root {
+      --primary: #2e7d32;
+      --primary-dark: #1b5e20;
+      --primary-light: #66bb6a;
+      --accent: #43a047;
+      --accent-light: #81c784;
+      --accent-glow: rgba(198, 40, 40, 0.18);
+      --bg: #ffffff;
+      --bg-soft: #fafafa;
+      --bg-card: #ffffff;
+      --surface: #f5f5f5;
+      --border: #ebebeb;
+      --border-focus: #c62828;
+      --text-primary: #111111;
+      --text-secondary: #555555;
+      --text-muted: #999999;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.09);
+      --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.12);
+      --shadow-red: 0 8px 32px rgba(198, 40, 40, 0.28);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 32px;
+      --radius-full: 9999px;
+      --transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+      --font: "Cairo", sans-serif;
+      --navbar-h: 72px;
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      font-family: var(--font);
+      cursor: pointer;
+      border: none;
+      outline: none;
+    }
+
+    input,
+    textarea,
+    select {
+      font-family: var(--font);
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--surface);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary);
+      border-radius: var(--radius-full);
+    }
+
+    /* ============================================================
+       UTILITIES
+    ============================================================ */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(198, 40, 40, 0.08);
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 560px;
+      line-height: 1.8;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .text-red {
+      color: var(--primary);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 32px;
+      border-radius: var(--radius-full);
+      font-size: 0.97rem;
+      font-weight: 700;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: var(--shadow-red);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 36px rgba(198, 40, 40, 0.38);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--primary);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #fff;
+      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebe5a;
+      transform: translateY(-2px);
+    }
+
+    /* ============================================================
+       KEYFRAMES
+    ============================================================ */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(1);
+        opacity: 0.8;
+      }
+
+      100% {
+        transform: scale(1.7);
+        opacity: 0;
+      }
+    }
+
+    @keyframes bounce-in {
+      0% {
+        transform: scale(0.7);
+        opacity: 0;
+      }
+
+      60% {
+        transform: scale(1.08);
+        opacity: 1;
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes slide-down {
+      from {
+        opacity: 0;
+        transform: translateY(-14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: -200% 0;
+      }
+
+      100% {
+        background-position: 200% 0;
+      }
+    }
+
+    @keyframes step-pop {
+      0% {
+        transform: scale(0.85);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    /* ============================================================
+       SCROLL REVEAL
+    ============================================================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition:
+        opacity 0.65s ease,
+        transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    .reveal-delay-5 {
+      transition-delay: 0.5s;
+    }
+
+    /* ============================================================
+       STICKY NAVBAR
+    ============================================================ */
+    .navbar {
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 0;
+      z-index: 1000;
+      height: var(--navbar-h);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid transparent;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: 24px;
+    }
+
+    /* Logo */
+    .navbar__logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .navbar__logo-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.3rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .navbar__logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .navbar__logo-text strong {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .navbar__logo-text span {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Nav links */
+    .navbar__nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .navbar__nav a {
+      position: relative;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .navbar__nav a::after {
+      content: "";
+      position: absolute;
+      bottom: 2px;
+      right: 14px;
+      left: 14px;
+      height: 2px;
+      background: var(--primary);
+      border-radius: var(--radius-full);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.25s ease;
+    }
+
+    .navbar__nav a:hover {
+      color: var(--primary);
+      background: rgba(198, 40, 40, 0.05);
+    }
+
+    .navbar__nav a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .navbar__nav a.active {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .navbar__nav a.active::after {
+      transform: scaleX(1);
+    }
+
+    .navbar__cta {
+      flex-shrink: 0;
+    }
+
+    .navbar__cta .btn {
+      padding: 10px 22px;
+      font-size: 0.88rem;
+    }
+
+    /* Hamburger */
+    .navbar__hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      background: none;
+      border-radius: var(--radius-sm);
+    }
+
+    .navbar__hamburger span {
+      display: block;
+      width: 24px;
+      height: 2.5px;
+      background: var(--text-primary);
+      border-radius: var(--radius-full);
+      transition: var(--transition);
+    }
+
+    .navbar__hamburger.open span:nth-child(1) {
+      transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .navbar__hamburger.open span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+
+    .navbar__hamburger.open span:nth-child(3) {
+      transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    /* Mobile menu */
+    .navbar__mobile-menu {
+      display: none;
+      position: fixed;
+      top: var(--navbar-h);
+      right: 0;
+      left: 0;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      padding: 20px 24px;
+      flex-direction: column;
+      gap: 4px;
+      z-index: 999;
+      animation: slide-down 0.25s ease;
+    }
+
+    .navbar__mobile-menu.open {
+      display: flex;
+    }
+
+    .navbar__mobile-menu a {
+      padding: 13px 16px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar__mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .navbar__mobile-menu a:hover,
+    .navbar__mobile-menu a.active {
+      color: var(--primary);
+      background: rgba(198, 40, 40, 0.05);
+    }
+
+    .navbar__mobile-menu .btn {
+      margin-top: 12px;
+      width: 100%;
+    }
+
+    /* ============================================================
+       HERO SECTION
+    ============================================================ */
+    .hero {
+      position: relative;
+      padding-top: calc(var(--navbar-h) + 80px);
+      padding-bottom: 80px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #fff 0%, #fff5f5 45%, #ffe8e8 100%);
+    }
+
+    .hero__decor {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero__decor::before {
+      content: "";
+      position: absolute;
+      top: -100px;
+      left: -100px;
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle,
+          rgba(198, 40, 40, 0.08) 0%,
+          transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero__decor::after {
+      content: "";
+      position: absolute;
+      bottom: -60px;
+      right: -60px;
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle,
+          rgba(198, 40, 40, 0.06) 0%,
+          transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero__grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(198, 40, 40, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(198, 40, 40, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    .hero__inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero__content {
+      animation: fadeInUp 0.7s ease both;
+    }
+
+    .hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(198, 40, 40, 0.08);
+      border: 1px solid rgba(198, 40, 40, 0.18);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 18px;
+      border-radius: var(--radius-full);
+      margin-bottom: 22px;
+    }
+
+    .hero__title {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 900;
+      color: var(--text-primary);
+      line-height: 1.18;
+      margin-bottom: 14px;
+    }
+
+    .hero__title span {
+      color: var(--primary);
+    }
+
+    .hero__subtitle {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+
+    .hero__desc {
+      font-size: 0.97rem;
+      color: var(--text-muted);
+      line-height: 1.85;
+      margin-bottom: 36px;
+      max-width: 480px;
+    }
+
+    .hero__actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    /* Hero stats */
+    .hero__stats {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .hero__stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero__stat strong {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .hero__stat span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Hero image side */
+    .hero__visual {
+      position: relative;
+      animation: fadeInUp 0.7s 0.2s ease both;
+    }
+
+    .hero__card-stack {
+      position: relative;
+      height: 360px;
+    }
+
+    .hero__card {
+      position: absolute;
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero__card--main {
+      top: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(135deg,
+          var(--primary),
+          var(--primary-dark));
+      color: #fff;
+      text-align: center;
+      padding: 36px 28px;
+      border-radius: var(--radius-xl);
+    }
+
+    .hero__card--main .big-icon {
+      font-size: 3.5rem;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .hero__card--main h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .hero__card--main p {
+      font-size: 0.88rem;
+      opacity: 0.82;
+    }
+
+    .hero__card--badge {
+      bottom: 80px;
+      left: -20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      white-space: nowrap;
+      animation: fadeIn 1s 0.6s ease both;
+    }
+
+    .hero__card--badge .badge-icon {
+      width: 42px;
+      height: 42px;
+      background: rgba(198, 40, 40, 0.1);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .hero__card--badge strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .hero__card--badge span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .hero__card--badge2 {
+      bottom: 0;
+      right: -10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      white-space: nowrap;
+      animation: fadeIn 1s 0.8s ease both;
+    }
+
+    .hero__card--badge2 .dot {
+      width: 12px;
+      height: 12px;
+      background: #4caf50;
+      border-radius: 50%;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.2);
+      animation: pulse-ring 0.9s ease-out infinite alternate;
+    }
+
+    .hero__card--badge2 strong {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    /* ============================================================
+       TRUST SECTION
+    ============================================================ */
+    .trust {
+      padding: 60px 0;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trust__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .trust-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 20px;
+      text-align: center;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .trust-card::before {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      height: 3px;
+      background: var(--primary);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+
+    .trust-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(198, 40, 40, 0.25);
+    }
+
+    .trust-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .trust-card__icon {
+      font-size: 2.4rem;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .trust-card__title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .trust-card__desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ============================================================
+       BOOKING FORM SECTION
+    ============================================================ */
+    .booking {
+      padding: 90px 0;
+      background: var(--bg);
+    }
+
+    .booking__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .booking__info {
+      position: sticky;
+      top: calc(var(--navbar-h) + 28px);
+    }
+
+    .booking__info-title {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.35;
+      margin-bottom: 14px;
+    }
+
+    .booking__info-title span {
+      color: var(--primary);
+    }
+
+    .booking__info-desc {
+      font-size: 0.97rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      margin-bottom: 32px;
+    }
+
+    .info-checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .info-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 18px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+    }
+
+    .info-check:hover {
+      border-color: rgba(198, 40, 40, 0.3);
+    }
+
+    .info-check__mark {
+      width: 26px;
+      height: 26px;
+      background: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .info-check__text strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .info-check__text span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Quick-action buttons */
+    .quick-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .quick-actions p {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .quick-actions .btn {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    /* ============================================================
+       BOOKING FORM CARD
+    ============================================================ */
+    .form-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 44px 40px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-card__header {
+      margin-bottom: 32px;
+    }
+
+    .form-card__title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .form-card__sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Progress steps inside form */
+    .form-progress {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      margin-bottom: 32px;
+    }
+
+    .progress-step {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      position: relative;
+    }
+
+    .progress-step:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 14px;
+      left: -50%;
+      right: 50%;
+      height: 2px;
+      background: var(--border);
+      z-index: 0;
+      transition: background 0.4s;
+    }
+
+    .progress-step.done:not(:last-child)::after {
+      background: var(--primary);
+    }
+
+    .progress-step__dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      z-index: 1;
+      transition: var(--transition);
+    }
+
+    .progress-step.active .progress-step__dot {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: rgba(198, 40, 40, 0.08);
+    }
+
+    .progress-step.done .progress-step__dot {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .progress-step__label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .progress-step.active .progress-step__label {
+      color: var(--primary);
+    }
+
+    .progress-step.done .progress-step__label {
+      color: var(--primary);
+    }
+
+    /* Form groups */
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .form-group.full {
+      grid-column: 1/-1;
+    }
+
+    .form-group label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.87rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .form-group label .req {
+      color: var(--primary);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 14px 18px;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      font-size: 0.97rem;
+      font-family: var(--font);
+      color: var(--text-primary);
+      background: var(--bg-soft);
+      transition: var(--transition);
+      appearance: none;
+      -webkit-appearance: none;
+    }
+
+    .form-control::placeholder {
+      color: var(--text-muted);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(198, 40, 40, 0.1);
+    }
+
+    .form-control.error {
+      border-color: #e53935;
+      box-shadow: 0 0 0 4px rgba(229, 57, 53, 0.1);
+    }
+
+    .form-control.success {
+      border-color: #43a047;
+      box-shadow: 0 0 0 4px rgba(67, 160, 71, 0.1);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    select.form-control {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23999' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 16px center;
+      padding-left: 42px;
+    }
+
+    input[type="date"].form-control,
+    input[type="time"].form-control {
+      cursor: pointer;
+    }
+
+    /* Inline messages */
+    .field-error {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      color: #e53935;
+      font-weight: 600;
+      margin-top: 5px;
+    }
+
+    .field-error.show {
+      display: flex;
+      animation: fadeInUp 0.2s ease;
+    }
+
+    .field-success {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      color: #43a047;
+      font-weight: 600;
+      margin-top: 5px;
+    }
+
+    .field-success.show {
+      display: flex;
+      animation: fadeInUp 0.2s ease;
+    }
+
+    /* Checkbox urgent */
+    .urgent-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 18px 20px;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: var(--transition);
+      margin-bottom: 24px;
+      user-select: none;
+    }
+
+    .urgent-check:hover {
+      border-color: var(--primary);
+      background: rgba(198, 40, 40, 0.02);
+    }
+
+    .urgent-check.checked {
+      border-color: var(--primary);
+      background: rgba(198, 40, 40, 0.04);
+    }
+
+    .urgent-check__box {
+      width: 22px;
+      height: 22px;
+      border: 2px solid var(--border);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: var(--transition);
+      color: #fff;
+      font-size: 0.85rem;
+    }
+
+    .urgent-check.checked .urgent-check__box {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .urgent-check__body strong {
+      display: block;
+      font-size: 0.93rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+    }
+
+    .urgent-check__body span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .urgent-check__badge {
+      margin-right: auto;
+      background: rgba(198, 40, 40, 0.1);
+      color: var(--primary);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      white-space: nowrap;
+      margin-top: 4px;
+      display: inline-block;
+    }
+
+    /* Submit button */
+    .form-submit {
+      width: 100%;
+      padding: 18px 32px;
+      border-radius: var(--radius-md);
+      font-size: 1.08rem;
+      font-weight: 800;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: var(--shadow-red);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .form-submit::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg,
+          rgba(255, 255, 255, 0.1),
+          transparent);
+    }
+
+    .form-submit:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 40px rgba(198, 40, 40, 0.4);
+    }
+
+    .form-submit:active {
+      transform: translateY(0);
+    }
+
+    .form-submit:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .spinner {
+      display: none;
+      width: 22px;
+      height: 22px;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    .form-submit.loading .spinner {
+      display: block;
+    }
+
+    .form-submit.loading .btn-text {
+      display: none;
+    }
+
+    /* Form trust strip */
+    .form-trust {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .form-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .form-trust-item span:first-child {
+      font-size: 1rem;
+    }
+
+    /* ============================================================
+       SUCCESS OVERLAY
+    ============================================================ */
+    .success-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9000;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(7px);
+      -webkit-backdrop-filter: blur(7px);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .success-overlay.show {
+      display: flex;
+    }
+
+    .success-popup {
+      background: #fff;
+      border-radius: var(--radius-xl);
+      padding: 48px 40px;
+      text-align: center;
+      max-width: 460px;
+      width: 100%;
+      box-shadow: var(--shadow-lg);
+      animation: bounce-in 0.4s ease;
+    }
+
+    .success-popup__anim {
+      font-size: 5rem;
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    .success-popup__title {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .success-popup__ref {
+      display: inline-block;
+      background: rgba(198, 40, 40, 0.08);
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      margin-bottom: 14px;
+    }
+
+    .success-popup__text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      margin-bottom: 28px;
+    }
+
+    .success-popup__actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .success-popup__actions .btn {
+      flex: 1;
+    }
+
+    /* ============================================================
+       PROCESS SECTION (HOW IT WORKS)
+    ============================================================ */
+    .process {
+      padding: 90px 0;
+      background: var(--bg-soft);
+    }
+
+    .process__header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .process__timeline {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+      position: relative;
+    }
+
+    .process__timeline::before {
+      content: "";
+      position: absolute;
+      top: 42px;
+      right: 10%;
+      left: 10%;
+      height: 2px;
+      background: linear-gradient(to left,
+          var(--primary),
+          rgba(198, 40, 40, 0.2));
+      z-index: 0;
+    }
+
+    .process-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+      padding: 0 10px;
+    }
+
+    .process-step__num {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: #fff;
+      border: 3px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .process-step:hover .process-step__num {
+      border-color: var(--primary);
+      transform: scale(1.12);
+      box-shadow: var(--shadow-red);
+      background: rgba(198, 40, 40, 0.04);
+    }
+
+    .process-step__title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .process-step__desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ============================================================
+       WHY CHOOSE US
+    ============================================================ */
+    .why {
+      padding: 90px 0;
+      background: var(--bg);
+    }
+
+    .why__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .why__visual {
+      background: linear-gradient(135deg,
+          var(--primary) 0%,
+          var(--primary-dark) 100%);
+      border-radius: var(--radius-xl);
+      padding: 52px 42px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why__visual::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: 220px;
+      height: 220px;
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 50%;
+    }
+
+    .why__visual::after {
+      content: "";
+      position: absolute;
+      bottom: -40px;
+      right: -40px;
+      width: 160px;
+      height: 160px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 50%;
+    }
+
+    .why__visual-icon {
+      font-size: 4rem;
+      display: block;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .why__visual h3 {
+      font-size: 1.7rem;
+      font-weight: 900;
+      margin-bottom: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .why__visual p {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      line-height: 1.85;
+      position: relative;
+      z-index: 1;
+    }
+
+    .why__rating {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .why__stars {
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+    }
+
+    .why__rating span {
+      font-size: 0.88rem;
+      opacity: 0.75;
+    }
+
+    .why__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .why-card {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      transition: var(--transition);
+    }
+
+    .why-card:hover {
+      border-color: rgba(198, 40, 40, 0.3);
+      background: rgba(198, 40, 40, 0.02);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .why-card__icon {
+      font-size: 1.8rem;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .why-card__title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 5px;
+    }
+
+    .why-card__desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ============================================================
+       TESTIMONIALS
+    ============================================================ */
+    .testimonials {
+      padding: 90px 0;
+      background: var(--bg-soft);
+    }
+
+    .testimonials__header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .testimonials__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .testi-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .testi-card::before {
+      content: '"';
+      position: absolute;
+      top: 16px;
+      left: 22px;
+      font-size: 4rem;
+      color: rgba(198, 40, 40, 0.08);
+      font-family: serif;
+      line-height: 1;
+    }
+
+    .testi-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(198, 40, 40, 0.2);
+    }
+
+    .testi-stars {
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+      color: #f59e0b;
+    }
+
+    .testi-text {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .testi-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg,
+          var(--primary),
+          var(--primary-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .testi-author__name {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .testi-author__loc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Rating aggregate */
+    .rating-aggregate {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+      padding: 24px 32px;
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .aggregate-score {
+      text-align: center;
+    }
+
+    .aggregate-score strong {
+      display: block;
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+
+    .aggregate-score span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .aggregate-stars {
+      font-size: 1.6rem;
+      letter-spacing: 3px;
+      color: #f59e0b;
+    }
+
+    .aggregate-count {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* ============================================================
+       FAQ SECTION
+    ============================================================ */
+    .faq {
+      padding: 80px 0;
+      background: var(--bg);
+    }
+
+    .faq__header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .faq__list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-item.open {
+      border-color: rgba(198, 40, 40, 0.3);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 26px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: right;
+      font-family: var(--font);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      transition: var(--transition);
+    }
+
+    .faq-trigger:hover {
+      color: var(--primary);
+    }
+
+    .faq-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(198, 40, 40, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.1rem;
+      color: var(--primary);
+      transition: var(--transition);
+    }
+
+    .faq-item.open .faq-icon {
+      background: var(--primary);
+      color: #fff;
+      transform: rotate(45deg);
+    }
+
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .faq-body.open {
+      max-height: 300px;
+    }
+
+    .faq-body__inner {
+      padding: 0 26px 22px;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+
+    /* ============================================================
+       FINAL CTA
+    ============================================================ */
+    .final-cta {
+      padding: 90px 0;
+      background: linear-gradient(135deg,
+          var(--primary) 0%,
+          var(--primary-dark) 100%);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .final-cta::before {
+      content: "";
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 360px;
+      height: 360px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+    }
+
+    .final-cta::after {
+      content: "";
+      position: absolute;
+      bottom: -60px;
+      left: -60px;
+      width: 280px;
+      height: 280px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+    }
+
+    .final-cta__inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .final-cta__tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      margin-bottom: 22px;
+    }
+
+    .final-cta__title {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 14px;
+      line-height: 1.3;
+    }
+
+    .final-cta__sub {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 42px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .final-cta__btns {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .final-cta__btns .btn-white {
+      background: #fff;
+      color: var(--primary);
+      font-weight: 800;
+      padding: 16px 38px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font);
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+    }
+
+    .final-cta__btns .btn-white:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .final-cta__btns .btn-green {
+      background: #25d366;
+      color: #fff;
+      font-weight: 800;
+      padding: 16px 38px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.35);
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font);
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+    }
+
+    .final-cta__btns .btn-green:hover {
+      transform: translateY(-3px);
+      background: #1ebe5a;
+    }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    .footer {
+      background: #111;
+      color: rgba(255, 255, 255, 0.7);
+      padding: 64px 0 0;
+    }
+
+    .footer__grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer__brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .footer__brand-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+    .footer__brand-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .footer__brand-desc {
+      font-size: 0.88rem;
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .footer__socials {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: var(--transition);
+    }
+
+    .social-btn:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    .footer__col-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .footer__links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer__links a {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.55);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .footer__links a::before {
+      content: "→";
+      color: var(--primary);
+      font-size: 0.75rem;
+    }
+
+    .footer__links a:hover {
+      color: #fff;
+      padding-right: 4px;
+    }
+
+    .footer__contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+
+    .footer__contact-item span:first-child {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .footer__bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer__bottom p {
+      font-size: 0.82rem;
+    }
+
+    .footer__bottom-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer__bottom-links a {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.45);
+      transition: color 0.2s;
+    }
+
+    .footer__bottom-links a:hover {
+      color: #fff;
+    }
+
+    /* ============================================================
+       FLOATING BUTTONS
+    ============================================================ */
+    .floating-btns {
+      position: fixed;
+      bottom: 90px;
+      left: 24px;
+      z-index: 800;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .float-btn {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+      position: relative;
+      border: none;
+      cursor: pointer;
+    }
+
+    .float-btn:hover {
+      transform: scale(1.12);
+    }
+
+    .float-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      animation: pulse-ring 1.4s ease-out infinite;
+    }
+
+    .float-btn.whatsapp {
+      background: #25d366;
+      color: #fff;
+    }
+
+    .float-btn.whatsapp::before {
+      border: 3px solid rgba(37, 211, 102, 0.5);
+    }
+
+    .float-btn.call {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .float-btn.call::before {
+      border: 3px solid rgba(198, 40, 40, 0.4);
+      animation-delay: 0.7s;
+    }
+
+    .float-btn__tooltip {
+      position: absolute;
+      left: calc(100% + 12px);
+      top: 50%;
+      transform: translateY(-50%);
+      background: #333;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+
+    .float-btn:hover .float-btn__tooltip {
+      opacity: 1;
+    }
+
+    /* Scroll to top */
+    .scroll-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--text-primary);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 799;
+    }
+
+    .scroll-top.show {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .scroll-top:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    /* ============================================================
+       MOBILE STICKY BOTTOM BAR
+    ============================================================ */
+    .mobile-cta-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      z-index: 700;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      gap: 10px;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .mobile-cta-bar a {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.95rem;
+      font-weight: 800;
+      transition: var(--transition);
+    }
+
+    .mobile-cta-bar .m-call {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .mobile-cta-bar .m-whatsapp {
+      background: #25d366;
+      color: #fff;
+    }
+
+    /* ============================================================
+       RESPONSIVE — TABLET
+    ============================================================ */
+    @media (max-width: 1024px) {
+      .hero__inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero__visual {
+        display: none;
+      }
+
+      .hero__desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero__actions {
+        justify-content: center;
+      }
+
+      .hero__stats {
+        justify-content: center;
+      }
+
+      .trust__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .booking__inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .booking__info {
+        position: static;
+      }
+
+      .process__timeline {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .process__timeline::before {
+        display: none;
+      }
+
+      .why__inner {
+        grid-template-columns: 1fr;
+      }
+
+      .testimonials__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* ============================================================
+       RESPONSIVE — MOBILE
+    ============================================================ */
+    @media (max-width: 768px) {
+      :root {
+        --navbar-h: 64px;
+      }
+
+      .navbar__nav,
+      .navbar__cta {
+        display: none;
+      }
+
+      .navbar__hamburger {
+        display: flex;
+      }
+
+      .hero {
+        padding-top: calc(var(--navbar-h) + 48px);
+        padding-bottom: 60px;
+      }
+
+      .hero__actions .btn {
+        flex: 1;
+        min-width: 130px;
+      }
+
+      .trust__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .form-card {
+        padding: 28px 20px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .form-row .form-group {
+        grid-column: 1;
+      }
+
+      .process__timeline {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .why__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .testimonials__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer__grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .footer__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .floating-btns {
+        bottom: 80px;
+        left: 16px;
+      }
+
+      .float-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+      }
+
+      .float-btn__tooltip {
+        display: none;
+      }
+
+      .scroll-top {
+        right: 16px;
+        bottom: 75px;
+      }
+
+      .mobile-cta-bar {
+        display: flex;
+      }
+
+      body {
+        padding-bottom: 70px;
+      }
+
+      .form-progress {
+        gap: 4px;
+      }
+
+      .progress-step__label {
+        font-size: 0.6rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .trust__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process__timeline {
+        grid-template-columns: 1fr;
+      }
+
+      .why__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .final-cta__btns {
+        flex-direction: column;
+      }
+
+      .final-cta__btns .btn-white,
+      .final-cta__btns .btn-green {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .success-popup {
+        padding: 36px 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ============================================================
+       STICKY NAVBAR
+  ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="القائمة الرئيسية">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="الصفحة الرئيسية">
+          <img src="asstes/img/logo.webp" alt="صيانة كريازي" class="site-logo"
+            style="width: 48px; height: 48px; object-fit: contain" />
+          <div class="navbar__logo-text">
+          <strong>فيوتشر هوم</strong>
+          <span>مركز صيانة متخصص (بعد الضمان)</span>
+        </div>
+        </a>
+
+        <ul class="navbar__nav" role="list">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li>
+            <a href="repair.html" class="active" aria-current="page">طلب صيانة</a>
+          </li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+
+        <div class="navbar__cta">
+          <a href="#booking-form" class="btn btn-primary">🔧 احجز صيانة فورية</a>
+        </div>
+
+        <button class="navbar__hamburger" id="hamburger" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="navbar__mobile-menu" id="mobileMenu" role="dialog" aria-label="القائمة المتنقلة">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="services.html">⚙️ الخدمات</a>
+    <a href="about.html">👥 من نحن</a>
+    <a href="repair.html" class="active">🔧 طلب صيانة</a>
+    <a href="contact.html">📞 اتصل بنا</a>
+    <a href="#booking-form" class="btn btn-primary" style="margin-top: 8px">احجز صيانة فورية</a>
+  </div>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__decor"></div>
+      <div class="hero__grid"></div>
+      <div class="container">
+        <div class="hero__inner">
+          <!-- Content -->
+          <div class="hero__content">
+            <div class="hero__badge">
+              🔧 خدمة صيانة متخصصة — استجابة فورية
+            </div>
+            <h1 class="hero__title" id="hero-title">
+              احجز صيانة <span class="text-red">كريازي</span> الآن
+            </h1>
+            <p class="hero__subtitle">فيوتشر هوم - متخصصون في خدمة ما بعد الضمان</p>
+            <p class="hero__desc">
+              نحن في فيوتشر هوم نوفر لك أسرع خدمة صيانة منزلية لأجهزة كريازي في مصر بكل احترافية ومصداقية.
+            </p>
+            <div class="hero__actions">
+              <a href="#booking-form" class="btn btn-primary">📋 احجز الآن</a>
+              <a href="tel:01014709207" class="btn btn-outline">📞 اتصال مباشر</a>
+              <a href="https://wa.me/201014709207" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 واتساب</a>
+            </div>
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <strong>+15,000</strong>
+                <span>عميل راضٍ</span>
+              </div>
+              <div class="hero__stat" style="
+                    border-right: 2px solid var(--border);
+                    border-left: 2px solid var(--border);
+                    padding: 0 28px;
+                  ">
+                <strong>98%</strong>
+                <span>معدل الرضا</span>
+              </div>
+              <div class="hero__stat">
+                <strong>فريق متخصص</strong>
+                <span>خدمة طوارئ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual (desktop only) -->
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero__card-stack">
+              <div class="hero__card hero__card--main">
+                <span class="big-icon">🛠️</span>
+                <h3>فيوتشر هوم للصيانة<br />في منزلك</h3>
+                <p>فنيون متخصصون — استجابة فورية — ضمان كامل</p>
+              </div>
+              <div class="hero__card hero__card--badge" style="padding: 14px 18px">
+                <div class="badge-icon">⏱️</div>
+                <div>
+                  <strong>30 دقيقة</strong>
+                  <span>متوسط وقت الاستجابة</span>
+                </div>
+              </div>
+              <div class="hero__card hero__card--badge2" style="padding: 14px 18px">
+                <div class="dot"></div>
+                <strong>الفريق متاح الآن</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TRUST ELEMENTS
+    ============================================================ -->
+    <section class="trust" aria-label="عناصر الثقة">
+      <div class="container">
+        <div class="trust__grid">
+          <div class="trust-card reveal reveal-delay-1">
+            <span class="trust-card__icon">⚡</span>
+            <div class="trust-card__title">خدمة خلال 24 ساعة</div>
+            <div class="trust-card__desc">
+              نصل إليك في نفس اليوم أو اليوم التالي على أقصى تقدير
+            </div>
+          </div>
+          <div class="trust-card reveal reveal-delay-2">
+            <span class="trust-card__icon">🛡️</span>
+            <div class="trust-card__title">ضمان على الصيانة</div>
+            <div class="trust-card__desc">
+              ضمان 3 أشهر كاملة على جميع الإصلاحات وقطع الغيار
+            </div>
+          </div>
+          <div class="trust-card reveal reveal-delay-3">
+            <span class="trust-card__icon">🔩</span>
+            <div class="trust-card__title">قطع غيار أصلية</div>
+            <div class="trust-card__desc">
+              نستخدم فقط قطع الغيار عالية الجودة والموثوقة
+            </div>
+          </div>
+          <div class="trust-card reveal reveal-delay-4">
+            <span class="trust-card__icon">👷</span>
+            <div class="trust-card__title">فنيون متخصصون</div>
+            <div class="trust-card__desc">
+              فريق خبير ومتخصص بخبرة أكثر من 10 سنوات في الصيانة
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BOOKING FORM SECTION
+    ============================================================ -->
+    <section class="booking" id="booking-form" aria-labelledby="booking-title">
+      <div class="container">
+        <div class="booking__inner">
+          <!-- Info Panel -->
+          <div class="booking__info reveal">
+            <div class="section-tag">📋 احجز الآن</div>
+            <h2 class="booking__info-title" id="booking-title">
+              أخبرنا بمشكلتك<br />
+              وسنصلها <span>فورًا</span>
+            </h2>
+            <p class="booking__info-desc">
+              النموذج يستغرق أقل من دقيقتين — وسيتواصل معك خبراؤنا خلال 30
+              دقيقة لتأكيد الموعد وتفاصيل الزيارة.
+            </p>
+            <div class="info-checklist">
+              <div class="info-check">
+                <div class="info-check__mark">✓</div>
+                <div class="info-check__text">
+                  <strong>الحجز مجاني تمامًا</strong>
+                  <span>لا توجد رسوم على الحجز أو الاستشارة الأولى</span>
+                </div>
+              </div>
+              <div class="info-check">
+                <div class="info-check__mark">✓</div>
+                <div class="info-check__text">
+                  <strong>الدفع بعد الإصلاح</strong>
+                  <span>تدفع فقط بعد أن تتأكد من صلاح الجهاز بالكامل</span>
+                </div>
+              </div>
+              <div class="info-check">
+                <div class="info-check__mark">✓</div>
+                <div class="info-check__text">
+                  <strong>سعر شفاف مسبق</strong>
+                  <span>نُبلغك بتكلفة الإصلاح قبل البدء — لا مفاجآت أبدًا</span>
+                </div>
+              </div>
+              <div class="info-check">
+                <div class="info-check__mark">✓</div>
+                <div class="info-check__text">
+                  <strong>خدمة منزلية 100%</strong>
+                  <span>الفني يأتي إليك — لا تحتاج لنقل الجهاز</span>
+                </div>
+              </div>
+            </div>
+            <div class="quick-actions">
+              <p>أو تواصل مباشرة</p>
+              <a href="tel:+201001234567" class="btn btn-primary">📞 اتصل بنا الآن</a>
+              <a href="https://wa.me/201001234567?text=مرحباً،%20أريد%20حجز%20صيانة%20كريازي" target="_blank"
+                rel="noopener" class="btn btn-whatsapp">💬 واتساب — رد فوري</a>
+            </div>
+          </div>
+
+          <!-- Form Card -->
+          <div class="form-card reveal reveal-delay-2" id="form-card">
+            <div class="form-card__header">
+              <div class="form-card__title">🔧 نموذج حجز الصيانة</div>
+              <div class="form-card__sub">
+                جميع الحقول المميزة بـ
+                <span style="color: var(--primary)">*</span> مطلوبة
+              </div>
+            </div>
+
+            <!-- Progress Indicator -->
+            <div class="form-progress" role="progressbar" aria-label="مراحل النموذج" aria-valuenow="1" aria-valuemin="1"
+              aria-valuemax="3">
+              <div class="progress-step active" data-step="1">
+                <div class="progress-step__dot">1</div>
+                <div class="progress-step__label">بياناتك</div>
+              </div>
+              <div class="progress-step" data-step="2">
+                <div class="progress-step__dot">2</div>
+                <div class="progress-step__label">الجهاز</div>
+              </div>
+              <div class="progress-step" data-step="3">
+                <div class="progress-step__dot">3</div>
+                <div class="progress-step__label">الموعد</div>
+              </div>
+            </div>
+
+            <form id="repairForm" novalidate aria-label="نموذج حجز الصيانة">
+              <!-- ─── Step 1: بيانات العميل ─── -->
+              <div class="form-step" id="step-1">
+                <div class="form-row">
+                  <!-- الاسم -->
+                  <div class="form-group">
+                    <label for="fullName">👤 الاسم الكامل <span class="req">*</span></label>
+                    <input type="text" id="fullName" name="fullName" class="form-control"
+                      placeholder="أدخل اسمك الكامل..." autocomplete="name" required aria-required="true"
+                      aria-describedby="fullName-error" />
+                    <div class="field-error" id="fullName-error" role="alert" aria-live="polite">
+                      ⚠️ يرجى إدخال الاسم الكامل (3 أحرف على الأقل)
+                    </div>
+                  </div>
+                  <!-- رقم الهاتف -->
+                  <div class="form-group">
+                    <label for="phone">📱 رقم الهاتف <span class="req">*</span></label>
+                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="01xxxxxxxxx"
+                      autocomplete="tel" required aria-required="true" aria-describedby="phone-error phone-ok"
+                      dir="ltr" />
+                    <div class="field-error" id="phone-error" role="alert" aria-live="polite">
+                      ⚠️ رقم الهاتف غير صحيح (01xxxxxxxxx)
+                    </div>
+                    <div class="field-success" id="phone-ok">
+                      ✅ رقم الهاتف صحيح
+                    </div>
+                  </div>
+                </div>
+                <!-- العنوان -->
+                <div class="form-group">
+                  <label for="address">📍 العنوان بالتفصيل <span class="req">*</span></label>
+                  <input type="text" id="address" name="address" class="form-control"
+                    placeholder="الشارع، الحي، المدينة..." autocomplete="street-address" required aria-required="true"
+                    aria-describedby="address-error" />
+                  <div class="field-error" id="address-error" role="alert" aria-live="polite">
+                    ⚠️ يرجى إدخال عنوانك
+                  </div>
+                </div>
+              </div>
+
+              <!-- ─── Step 2: الجهاز والعطل ─── -->
+              <div class="form-step" id="step-2">
+                <div class="form-row">
+                  <!-- نوع الجهاز -->
+                  <div class="form-group">
+                    <label for="deviceType">🔧 نوع الجهاز <span class="req">*</span></label>
+                    <select id="deviceType" name="deviceType" class="form-control" required aria-required="true"
+                      aria-describedby="deviceType-error">
+                      <option value="" disabled selected>
+                        اختر الجهاز...
+                      </option>
+                      <option value="fridge">ثلاجة / براد</option>
+                      <option value="washing">غسالة ملابس</option>
+                      <option value="freezer">ديب فريزر</option>
+                      <option value="ac">تكييف هواء</option>
+                      <option value="dishwasher">غسالة أطباق</option>
+                      <option value="oven">فرن / بوتاجاز</option>
+                      <option value="dryer">مجفف ملابس</option>
+                      <option value="other">جهاز آخر</option>
+                    </select>
+                    <div class="field-error" id="deviceType-error" role="alert" aria-live="polite">
+                      ⚠️ يرجى اختيار نوع الجهاز
+                    </div>
+                  </div>
+                  <!-- نوع العطل -->
+                  <div class="form-group">
+                    <label for="faultType">⚠️ نوع العطل <span class="req">*</span></label>
+                    <select id="faultType" name="faultType" class="form-control" required aria-required="true"
+                      aria-describedby="faultType-error">
+                      <option value="" disabled selected>
+                        اختر نوع العطل...
+                      </option>
+                      <option value="no-power">لا يعمل / لا يشتغل</option>
+                      <option value="no-cool">لا يبرد / لا يثلج</option>
+                      <option value="noise">صوت غريب / ضجيج</option>
+                      <option value="leak">تسريب ماء / غاز</option>
+                      <option value="heat">يسخن بشكل غير طبيعي</option>
+                      <option value="display">مشكلة في الشاشة / العرض</option>
+                      <option value="door">مشكلة في الباب / الختم</option>
+                      <option value="motor">مشكلة في الموتور</option>
+                      <option value="other">عطل آخر</option>
+                    </select>
+                    <div class="field-error" id="faultType-error" role="alert" aria-live="polite">
+                      ⚠️ يرجى اختيار نوع العطل
+                    </div>
+                  </div>
+                </div>
+                <!-- وصف المشكلة -->
+                <div class="form-group">
+                  <label for="problem">📝 وصف المشكلة بالتفصيل <span class="req">*</span></label>
+                  <textarea id="problem" name="problem" class="form-control"
+                    placeholder="اشرح المشكلة بالتفصيل لنستعد لها قبل الوصول... (مثال: الثلاجة تعمل لكن لا تبرد، الكمبروسور يشتغل ويوقف كل 5 دقائق)"
+                    required aria-required="true" aria-describedby="problem-error" rows="4"></textarea>
+                  <div class="field-error" id="problem-error" role="alert" aria-live="polite">
+                    ⚠️ يرجى وصف المشكلة (10 أحرف على الأقل)
+                  </div>
+                </div>
+              </div>
+
+              <!-- ─── Step 3: الموعد ─── -->
+              <div class="form-step" id="step-3">
+                <div class="form-row">
+                  <!-- التاريخ -->
+                  <div class="form-group">
+                    <label for="visitDate">📅 تاريخ الزيارة المفضل
+                      <span class="req">*</span></label>
+                    <input type="date" id="visitDate" name="visitDate" class="form-control" required
+                      aria-required="true" aria-describedby="visitDate-error" />
+                    <div class="field-error" id="visitDate-error" role="alert" aria-live="polite">
+                      ⚠️ يرجى اختيار تاريخ الزيارة
+                    </div>
+                  </div>
+                  <!-- الوقت -->
+                  <div class="form-group">
+                    <label for="visitTime">🕐 الوقت المفضل <span class="req">*</span></label>
+                    <select id="visitTime" name="visitTime" class="form-control" required aria-required="true"
+                      aria-describedby="visitTime-error">
+                      <option value="" disabled selected>
+                        اختر الوقت...
+                      </option>
+                      <option value="08-10">8:00 ص — 10:00 ص</option>
+                      <option value="10-12">10:00 ص — 12:00 م</option>
+                      <option value="12-14">12:00 م — 2:00 م</option>
+                      <option value="14-16">2:00 م — 4:00 م</option>
+                      <option value="16-18">4:00 م — 6:00 م</option>
+                      <option value="18-20">6:00 م — 8:00 م</option>
+                      <option value="any">أي وقت مناسب</option>
+                    </select>
+                    <div class="field-error" id="visitTime-error" role="alert" aria-live="polite">
+                      ⚠️ يرجى اختيار وقت الزيارة
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Urgent Checkbox -->
+                <div class="urgent-check" id="urgentCheck" role="checkbox" aria-checked="false" tabindex="0"
+                  aria-label="طلب خدمة عاجلة">
+                  <div class="urgent-check__box" aria-hidden="true">✓</div>
+                  <div class="urgent-check__body">
+                    <strong>⚡ أحتاج خدمة عاجلة — نفس اليوم</strong>
+                    <span>سيُعطى طلبك الأولوية القصوى ويُرسل إليك فني في أقرب وقت
+                      ممكن</span>
+                    <span class="urgent-check__badge">رسوم إضافية بسيطة تُذكر عند التواصل</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Submit -->
+              <button type="submit" class="form-submit" id="submitBtn" aria-label="تأكيد حجز الصيانة">
+                <div class="spinner" aria-hidden="true"></div>
+                <span class="btn-text">🚀 تأكيد طلب الصيانة</span>
+              </button>
+
+              <!-- Form trust strip -->
+              <div class="form-trust" role="list">
+                <div class="form-trust-item" role="listitem">
+                  <span>🔒</span> بياناتك آمنة
+                </div>
+                <div class="form-trust-item" role="listitem">
+                  <span>✅</span> حجز مجاني
+                </div>
+                <div class="form-trust-item" role="listitem">
+                  <span>⚡</span> رد خلال 30 دقيقة
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SUCCESS OVERLAY
+    ============================================================ -->
+    <div class="success-overlay" id="successOverlay" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <div class="success-popup">
+        <span class="success-popup__anim">🎉</span>
+        <h3 class="success-popup__title" id="popup-title">
+          تم حجز طلبك بنجاح!
+        </h3>
+        <div class="success-popup__ref" id="bookingRef">
+          رقم الطلب: KR-000000
+        </div>
+        <p class="success-popup__text">
+          سيتواصل معك أحد خبرائنا خلال <strong>30 دقيقة</strong> لتأكيد موعد
+          الزيارة. يُرجى إبقاء هاتفك متاحًا.
+        </p>
+        <div class="success-popup__actions">
+          <a href="tel:+201001234567" class="btn btn-primary" style="flex: 1">📞 اتصال مباشر</a>
+          <button id="successCloseBtn" class="btn btn-outline" style="flex: 1">
+            حسناً، شكراً
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         PROCESS SECTION
+    ============================================================ -->
+    <section class="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="process__header reveal">
+          <div class="section-tag">🔄 كيف تتم الخدمة</div>
+          <h2 class="section-title" id="process-title">خمس خطوات بسيطة</h2>
+          <p class="section-subtitle">
+            من لحظة الحجز حتى تسليم الجهاز — عملية شفافة وسريعة.
+          </p>
+        </div>
+        <div class="process__timeline">
+          <div class="process-step reveal reveal-delay-1">
+            <div class="process-step__num">📋</div>
+            <div class="process-step__title">إرسال الطلب</div>
+            <div class="process-step__desc">
+              تملأ نموذج الحجز بتفاصيل الجهاز والعطل
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-2">
+            <div class="process-step__num">📞</div>
+            <div class="process-step__title">التواصل معك</div>
+            <div class="process-step__desc">
+              يتصل بك خبير خلال 30 دقيقة لتأكيد الموعد
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-3">
+            <div class="process-step__num">🚗</div>
+            <div class="process-step__title">زيارة الفني</div>
+            <div class="process-step__desc">
+              يصل الفني المتخصص لموقعك في الموعد المحدد
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-4">
+            <div class="process-step__num">🔧</div>
+            <div class="process-step__title">الإصلاح</div>
+            <div class="process-step__desc">
+              يُصلح الجهاز بقطع غيار أصلية أمام عينيك
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-5">
+            <div class="process-step__num">✅</div>
+            <div class="process-step__title">التسليم والضمان</div>
+            <div class="process-step__desc">
+              تستلم الجهاز سليماً مع ورقة ضمان 3 أشهر
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY CHOOSE US
+    ============================================================ -->
+    <section class="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="why__inner">
+          <div class="why__visual reveal">
+            <span class="why__visual-icon">🏆</span>
+            <h3>لماذا نحن الخيار الأول؟</h3>
+            <p>
+              أكثر من 10 سنوات من الخبرة في صيانة أجهزة كريازي — نحن نعرف كل
+              جهاز كأننا صنعناه.
+            </p>
+            <div class="why__rating">
+              <span class="why__stars">⭐⭐⭐⭐⭐</span>
+              <span>4.9 / 5 — من أكثر من 3,200 تقييم</span>
+            </div>
+          </div>
+          <div>
+            <div class="section-tag reveal">🌟 مزايانا</div>
+            <h2 class="section-title reveal" id="why-title">
+              ما يميزنا <span class="text-red">عن غيرنا</span>
+            </h2>
+            <div class="why__grid" style="margin-top: 28px">
+              <div class="why-card reveal reveal-delay-1">
+                <span class="why-card__icon">🎓</span>
+                <div class="why-card__title">خبرة +10 سنوات</div>
+                <div class="why-card__desc">
+                  فريقنا خبير ومتخصص في التعامل مع أحدث تقنيات الصيانة
+                </div>
+              </div>
+              <div class="why-card reveal reveal-delay-2">
+                <span class="why-card__icon">⚡</span>
+                <div class="why-card__title">سرعة الاستجابة</div>
+                <div class="why-card__desc">
+                  في 90% من الحالات نصلك في نفس يوم الطلب
+                </div>
+              </div>
+              <div class="why-card reveal reveal-delay-3">
+                <span class="why-card__icon">🛡️</span>
+                <div class="why-card__title">ضمان الإصلاح</div>
+                <div class="why-card__desc">
+                  3 أشهر ضمان على العمل والقطع — نصلح مجاناً عند التكرار
+                </div>
+              </div>
+              <div class="why-card reveal reveal-delay-4">
+                <span class="why-card__icon">💰</span>
+                <div class="why-card__title">أسعار منافسة</div>
+                <div class="why-card__desc">
+                  تعرف السعر الكامل قبل البدء — الدفع فقط بعد الإصلاح
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+    ============================================================ -->
+    <section class="testimonials" aria-labelledby="testi-title">
+      <div class="container">
+        <div class="testimonials__header reveal">
+          <div class="section-tag">⭐ آراء العملاء</div>
+          <h2 class="section-title" id="testi-title">ماذا يقول عملاؤنا</h2>
+          <p class="section-subtitle">
+            أكثر من 15,000 عميل راضٍ — إليك بعض تجاربهم معنا.
+          </p>
+        </div>
+        <div class="testimonials__grid">
+          <div class="testi-card reveal reveal-delay-1">
+            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+            <p class="testi-text">
+              ممتازين جداً! الفني وصل في نفس اليوم وأصلح الثلاجة في أقل من
+              ساعة. الأسعار معقولة جداً ومحدش حاسس إنه اتغلب.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">م</div>
+              <div>
+                <div class="testi-author__name">محمد الشريف</div>
+                <div class="testi-author__loc">مدينة نصر، القاهرة</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card reveal reveal-delay-2">
+            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+            <p class="testi-text">
+              طلبت صيانة الغسالة وجاء الفني في الموعد بالضبط. الإصلاح كان
+              احترافي وفاهم في شغله. بعد شهر الغسالة شغالة زي أول.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">س</div>
+              <div>
+                <div class="testi-author__name">سمر العمري</div>
+                <div class="testi-author__loc">المعادي، القاهرة</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card reveal reveal-delay-3">
+            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+            <p class="testi-text">
+              الديب فريزر كان بيصدر صوت عالي جداً. حجزت عبر الواتساب والفني
+              جاء في أقل من 3 ساعات. ضمان 3 شهور وكمان متابع مع المشكلة.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">أ</div>
+              <div>
+                <div class="testi-author__name">أحمد رضا</div>
+                <div class="testi-author__loc">هليوبوليس، القاهرة</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aggregate Rating -->
+        <div class="rating-aggregate reveal">
+          <div class="aggregate-score">
+            <strong>4.9</strong>
+            <span>من 5</span>
+          </div>
+          <div class="aggregate-stars">⭐⭐⭐⭐⭐</div>
+          <div class="aggregate-count">بناءً على +3,200 تقييم موثق</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ SECTION
+    ============================================================ -->
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq__header reveal">
+          <div class="section-tag">❓ أسئلة شائعة</div>
+          <h2 class="section-title" id="faq-title">
+            قبل الحجز — اعرف الإجابة
+          </h2>
+          <p class="section-subtitle">
+            إجابات على أكثر الأسئلة شيوعاً قبل طلب الصيانة.
+          </p>
+        </div>
+        <div class="faq__list" role="list">
+          <div class="faq-item reveal reveal-delay-1" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-1">
+              <span>هل الحجز مجاني أم يوجد رسوم؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-1" aria-hidden="true">
+              <div class="faq-body__inner">
+                الحجز مجاني تماماً ولا توجد أي رسوم على الاستشارة أو التشخيص
+                الأولي. تدفع فقط تكلفة الإصلاح بعد اعتمادك للعمل وبعد انتهاء
+                الفني من الإصلاح بنجاح.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-2" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>هل الدفع قبل الصيانة أم بعدها؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-2" aria-hidden="true">
+              <div class="faq-body__inner">
+                الدفع يكون فقط بعد الانتهاء من الإصلاح وتأكدك الشخصي من صلاح
+                الجهاز. نُبلغك بالتكلفة الكاملة قبل البدء في الإصلاح — ليس
+                هناك أي رسوم خفية أو مفاجآت.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-3" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>ما مدة ضمان الإصلاح؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-3" aria-hidden="true">
+              <div class="faq-body__inner">
+                جميع إصلاحاتنا مضمونة لمدة 3 أشهر كاملة على قطع الغيار
+                والعمالة. في حالة تكرار نفس المشكلة خلال فترة الضمان، نعالجها
+                مجاناً تماماً دون أي تكلفة إضافية.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-4" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>كم تستغرق الصيانة وهل هي في نفس اليوم؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-4" aria-hidden="true">
+              <div class="faq-body__inner">
+                في أغلب الحالات نصلك في نفس اليوم أو اليوم التالي. الإصلاح
+                يستغرق في المتوسط من 30 دقيقة إلى ساعتين حسب نوع العطل. إذا
+                احتاج الجهاز قطعة غيار غير متوفرة، نُبلغك فوراً ونحضرها في
+                أسرع وقت.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-delay-5" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-5">
+              <span>هل تعملون في الإجازات والعطلات الرسمية؟</span>
+              <div class="faq-icon" aria-hidden="true">+</div>
+            </button>
+            <div class="faq-body" id="faq-5" aria-hidden="true">
+              <div class="faq-body__inner">
+                نعم، نعمل طوال أيام السنة بما فيها الإجازات والأعياد الرسمية.
+                فريق الطوارئ لدينا متاح على مدار الساعة 24/7 للحالات العاجلة.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FINAL CTA SECTION
+    ============================================================ -->
+    <section class="final-cta" aria-labelledby="final-cta-title">
+      <div class="container">
+        <div class="final-cta__inner reveal">
+          <div class="final-cta__tag">🚀 احجز الآن</div>
+          <h2 class="final-cta__title" id="final-cta-title">
+            احجز الآن وسيتم<br />التواصل معك فورًا
+          </h2>
+          <p class="final-cta__sub">
+            لا تنتظر — كل دقيقة تمر قد تزيد الضرر. فريقنا جاهز الآن لمساعدتك.
+          </p>
+          <div class="final-cta__btns">
+            <a href="tel:01014709207" class="btn-white">📞 اتصل بنا الآن</a>
+            <a href="https://wa.me/201014709207?text=مرحباً،%20أريد%20حجز%20صيانة%20كريازي%20الآن" target="_blank"
+              rel="noopener" class="btn-green">💬 واتساب — رد فوري</a>
+            <a href="#booking-form" class="btn-white">📋 احجز عبر النموذج</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-logo">
+            <img src="asstes/img/logo.webp" alt="فيوتشر هوم" class="site-logo"
+              style="width: 48px; height: 48px; object-fit: contain" />
+            <span class="footer__brand-name">فيوتشر هوم للصيانة</span>
+          </div>
+          <p class="footer__brand-desc">
+            مركز صيانة مستقل متخصص في أجهزة كريازي — نقدم خدمة احترافية وسريعة مع ضمان
+            على جميع الإصلاحات. متواجدون على مدار الساعة لخدمتكم.
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="social-btn" aria-label="فيسبوك">📘</a>
+            <a href="#" class="social-btn" aria-label="واتساب">💬</a>
+            <a href="#" class="social-btn" aria-label="يوتيوب">📺</a>
+            <a href="#" class="social-btn" aria-label="إنستغرام">📷</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">روابط سريعة</div>
+          <ul class="footer__links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="repair.html">طلب صيانة</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="ethics.html">اخلاء المسؤولية</a></li>
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">خدماتنا</div>
+          <ul class="footer__links">
+            <li><a href="services.html">صيانة ثلاجات</a></li>
+            <li><a href="services.html">صيانة غسالات</a></li>
+            <li><a href="services.html">صيانة تكييفات</a></li>
+            <li><a href="services.html">صيانة فريزرات</a></li>
+            <li><a href="services.html">صيانة بوتاجازات</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">تواصل معنا</div>
+          <div class="footer__contact-item">
+            <span>📞</span><a href="tel:01014709207" style="color: rgba(255, 255, 255, 0.7)">01014709207</a>
+          </div>
+          <div class="footer__contact-item">
+            <span>💬</span><a href="https://wa.me/201014709207" target="_blank" rel="noopener"
+              style="color: rgba(255, 255, 255, 0.7)">واتساب — رد فوري</a>
+          </div>
+          <div class="footer__contact-item">
+            <span>📧</span><a href="mailto:info@kiriazi-service.com"
+              style="color: rgba(255, 255, 255, 0.7)">info@kiriazi-service.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <span>📍</span><span>القاهرة، جمهورية مصر العربية</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 فيوتشر هوم — جميع الحقوق محفوظة
+          <br>
+          <small style="opacity: 0.5; font-size: 0.7rem;">مركز صيانة متخصص في صيانة أجهزة كريازي المنزلية بعد انتهاء الضمان، مع تقديم خدمات صيانة وإصلاح لجميع الأجهزة المنزلية بمهنية عالية.</small>
+        </p>
+        <div class="footer__bottom-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+          <a href="#">خريطة الموقع</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       FLOATING BUTTONS
+  ============================================================ -->
+  <div class="floating-btns" aria-label="أزرار التواصل السريع">
+    <a href="https://wa.me/201014709207?text=مرحباً،%20أريد%20حجز%20صيانة%20كريازي" class="float-btn whatsapp"
+      target="_blank" rel="noopener" aria-label="واتساب">
+      💬<span class="float-btn__tooltip">واتساب — رد فوري</span>
+    </a>
+    <a href="tel:01014709207" class="float-btn call" aria-label="اتصل بنا">
+      📞<span class="float-btn__tooltip">اتصل الآن</span>
+    </a>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="العودة لأعلى الصفحة">
+    ↑
+  </button>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-cta-bar" aria-label="أزرار التواصل للجوال">
+    <a href="tel:01014709207" class="m-call">📞 اتصل الآن</a>
+    <a href="https://wa.me/201014709207" target="_blank" rel="noopener" class="m-whatsapp">💬 واتساب</a>
+  </div>
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script type="module">
+    /* ── Firebase Firestore ── */
+    import { db } from "./firebase.js";
+    import { collection, addDoc } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+
+    "use strict";
+
+    /* ============================================================
+         NAVBAR — scroll effect + hamburger
+      ============================================================ */
+    const navbar = document.getElementById("navbar");
+    const hamburger = document.getElementById("hamburger");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 20);
+        document
+          .getElementById("scrollTop")
+          .classList.toggle("show", window.scrollY > 400);
+      },
+      { passive: true },
+    );
+
+    hamburger.addEventListener("click", () => {
+      const open = hamburger.classList.toggle("open");
+      mobileMenu.classList.toggle("open", open);
+      hamburger.setAttribute("aria-expanded", String(open));
+      document.body.style.overflow = open ? "hidden" : "";
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!navbar.contains(e.target) && !mobileMenu.contains(e.target)) {
+        hamburger.classList.remove("open");
+        mobileMenu.classList.remove("open");
+        hamburger.setAttribute("aria-expanded", "false");
+        document.body.style.overflow = "";
+      }
+    });
+
+    /* ============================================================
+         SCROLL TO TOP
+      ============================================================ */
+    document.getElementById("scrollTop").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    /* ============================================================
+         SMOOTH SCROLL for anchor links
+      ============================================================ */
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+      a.addEventListener("click", (e) => {
+        const target = document.querySelector(a.getAttribute("href"));
+        if (!target) return;
+        e.preventDefault();
+        const offset =
+          parseInt(
+            getComputedStyle(document.documentElement).getPropertyValue(
+              "--navbar-h",
+            ),
+            10,
+          ) + 16;
+        window.scrollTo({
+          top: target.getBoundingClientRect().top + window.scrollY - offset,
+          behavior: "smooth",
+        });
+      });
+    });
+
+    /* ============================================================
+         SCROLL REVEAL
+      ============================================================ */
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("visible");
+            revealObserver.unobserve(e.target);
+          }
+        });
+      },
+      { threshold: 0.12 },
+    );
+    document
+      .querySelectorAll(".reveal")
+      .forEach((el) => revealObserver.observe(el));
+
+    /* ============================================================
+         SET MINIMUM DATE to today
+      ============================================================ */
+    const visitDateInput = document.getElementById("visitDate");
+    const today = new Date();
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, "0");
+    const dd = String(today.getDate()).padStart(2, "0");
+    visitDateInput.min = `${yyyy}-${mm}-${dd}`;
+
+    /* ============================================================
+         URGENT CHECKBOX
+      ============================================================ */
+    const urgentCheck = document.getElementById("urgentCheck");
+    let isUrgent = false;
+
+    const toggleUrgent = () => {
+      isUrgent = !isUrgent;
+      urgentCheck.classList.toggle("checked", isUrgent);
+      urgentCheck.setAttribute("aria-checked", String(isUrgent));
+    };
+
+    urgentCheck.addEventListener("click", toggleUrgent);
+    urgentCheck.addEventListener("keydown", (e) => {
+      if (e.key === " " || e.key === "Enter") {
+        e.preventDefault();
+        toggleUrgent();
+      }
+    });
+
+    /* ============================================================
+         PROGRESS INDICATOR — update on field interaction
+      ============================================================ */
+    const steps = document.querySelectorAll(".progress-step");
+
+    const updateProgress = () => {
+      // Step 1 done: fullName + phone + address filled
+      const s1 = ["fullName", "phone", "address"].every((id) =>
+        document.getElementById(id).value.trim(),
+      );
+      // Step 2 done: deviceType + faultType + problem filled
+      const s2 = ["deviceType", "faultType", "problem"].every((id) =>
+        document.getElementById(id).value.trim(),
+      );
+      // Step 3 done: visitDate + visitTime filled
+      const s3 = ["visitDate", "visitTime"].every((id) =>
+        document.getElementById(id).value.trim(),
+      );
+
+      steps[0].classList.toggle("done", s1);
+      steps[0].classList.toggle("active", !s1);
+      steps[1].classList.toggle("done", s2 && s1);
+      steps[1].classList.toggle("active", s1 && !s2);
+      steps[2].classList.toggle("done", s3 && s1 && s2);
+      steps[2].classList.toggle("active", s1 && s2 && !s3);
+    };
+
+    [
+      "fullName",
+      "phone",
+      "address",
+      "deviceType",
+      "faultType",
+      "problem",
+      "visitDate",
+      "visitTime",
+    ].forEach((id) => {
+      document.getElementById(id).addEventListener("change", updateProgress);
+      document.getElementById(id).addEventListener("input", updateProgress);
+    });
+
+    /* ============================================================
+         FORM VALIDATION HELPERS
+      ============================================================ */
+    const showErr = (id, msg) => {
+      const el = document.getElementById(id + "-error");
+      const inp = document.getElementById(id);
+      if (el) {
+        if (msg) el.textContent = msg;
+        el.classList.add("show");
+      }
+      if (inp) {
+        inp.classList.add("error");
+        inp.classList.remove("success");
+      }
+    };
+    const clearErr = (id) => {
+      const el = document.getElementById(id + "-error");
+      const inp = document.getElementById(id);
+      if (el) el.classList.remove("show");
+      if (inp) inp.classList.remove("error");
+    };
+    const showOk = (id) => {
+      const el = document.getElementById(id + "-ok");
+      const inp = document.getElementById(id);
+      if (el) el.classList.add("show");
+      if (inp) {
+        inp.classList.add("success");
+        inp.classList.remove("error");
+      }
+    };
+    const clearOk = (id) => {
+      const el = document.getElementById(id + "-ok");
+      if (el) el.classList.remove("show");
+    };
+
+    /* ============================================================
+         VALIDATORS
+      ============================================================ */
+    const validators = {
+      fullName: (v) =>
+        v.trim().length < 3
+          ? "يرجى إدخال الاسم الكامل (3 أحرف على الأقل)"
+          : null,
+      phone: (v) =>
+        !/^(01)[0-9]{9}$/.test(v.replace(/[\s\-]/g, ""))
+          ? "رقم الهاتف غير صحيح — يجب أن يبدأ بـ 01 ويحتوي 11 رقم"
+          : null,
+      address: (v) =>
+        v.trim().length < 5 ? "يرجى إدخال العنوان بشكل كافٍ" : null,
+      deviceType: (v) => (!v ? "يرجى اختيار نوع الجهاز" : null),
+      faultType: (v) => (!v ? "يرجى اختيار نوع العطل" : null),
+      problem: (v) =>
+        v.trim().length < 10 ? "يرجى وصف المشكلة (10 أحرف على الأقل)" : null,
+      visitDate: (v) => (!v ? "يرجى اختيار تاريخ الزيارة" : null),
+      visitTime: (v) => (!v ? "يرجى اختيار وقت الزيارة" : null),
+    };
+
+    /* ============================================================
+         LIVE VALIDATION ON BLUR
+      ============================================================ */
+    Object.keys(validators).forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.addEventListener("blur", () => {
+        const err = validators[id](el.value);
+        if (err) {
+          showErr(id, err);
+          clearOk(id);
+        } else {
+          clearErr(id);
+          if (id === "phone") showOk(id);
+        }
+      });
+      el.addEventListener("input", () => {
+        if (el.classList.contains("error")) {
+          const err = validators[id](el.value);
+          if (!err) {
+            clearErr(id);
+            if (id === "phone") showOk(id);
+          }
+        }
+      });
+    });
+
+    /* ============================================================
+         FORM SUBMIT
+      ============================================================ */
+    const form = document.getElementById("repairForm");
+    const submitBtn = document.getElementById("submitBtn");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      // Validate all fields
+      let hasError = false;
+      Object.keys(validators).forEach((id) => {
+        const el = document.getElementById(id);
+        const err = validators[id](el.value);
+        if (err) {
+          showErr(id, err);
+          hasError = true;
+        } else {
+          clearErr(id);
+        }
+      });
+
+      if (hasError) {
+        const firstErr = form.querySelector(".form-control.error");
+        if (firstErr) {
+          firstErr.scrollIntoView({ behavior: "smooth", block: "center" });
+          firstErr.focus();
+        }
+        return;
+      }
+
+      // Loading
+      submitBtn.classList.add("loading");
+      submitBtn.disabled = true;
+
+      // ── Collect form data ──
+      const name    = document.getElementById("fullName").value.trim();
+      const phone   = document.getElementById("phone").value.trim();
+      const device  = document.getElementById("deviceType").value;
+
+      try {
+        // ── Send to Firestore ──
+        const docRef = await addDoc(collection(db, "repairRequests"), {
+          name,
+          phone,
+          device,
+          address:   document.getElementById("address").value.trim(),
+          faultType: document.getElementById("faultType").value,
+          problem:   document.getElementById("problem").value.trim(),
+          visitDate: document.getElementById("visitDate").value,
+          visitTime: document.getElementById("visitTime").value,
+          urgent:    isUrgent,
+          brand:     "kiriazi",
+          status:    "pending",
+          createdAt: new Date(),
+        });
+
+        submitBtn.classList.remove("loading");
+        submitBtn.disabled = false;
+
+        // Use the auto-generated Firestore doc ID as booking ref
+        const ref = "KR-" + docRef.id.slice(0, 6).toUpperCase();
+        document.getElementById("bookingRef").textContent = "رقم الطلب: " + ref;
+
+        showSuccessPopup();
+        form.reset();
+        Object.keys(validators).forEach((id) => {
+          clearErr(id);
+          clearOk(id);
+          const el = document.getElementById(id);
+          if (el) {
+            el.classList.remove("success", "error");
+          }
+        });
+        isUrgent = false;
+        urgentCheck.classList.remove("checked");
+        urgentCheck.setAttribute("aria-checked", "false");
+        updateProgress();
+
+      } catch (err) {
+        console.error("Firestore error:", err);
+        alert("حدث خطأ أثناء إرسال الطلب. يرجى المحاولة مجددًا أو الاتصال بنا مباشرةً.");
+        submitBtn.classList.remove("loading");
+        submitBtn.disabled = false;
+      }
+    });
+
+    /* ============================================================
+         SUCCESS POPUP
+      ============================================================ */
+    const overlay = document.getElementById("successOverlay");
+
+    function showSuccessPopup() {
+      overlay.classList.add("show");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeSuccess() {
+      overlay.classList.remove("show");
+      document.body.style.overflow = "";
+    }
+
+    // Attach listener to Close Button
+    document.getElementById("successCloseBtn").addEventListener("click", closeSuccess);
+
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) closeSuccess();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && overlay.classList.contains("show"))
+        closeSuccess();
+    });
+
+    /* ============================================================
+         FAQ ACCORDION
+      ============================================================ */
+    document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const item = trigger.closest(".faq-item");
+        const body = item.querySelector(".faq-body");
+        const isOpen = item.classList.contains("open");
+
+        // Close all
+        document.querySelectorAll(".faq-item.open").forEach((open) => {
+          open.classList.remove("open");
+          open.querySelector(".faq-body").classList.remove("open");
+          open
+            .querySelector(".faq-trigger")
+            .setAttribute("aria-expanded", "false");
+          open.querySelector(".faq-body").setAttribute("aria-hidden", "true");
+        });
+
+        // Toggle current
+        if (!isOpen) {
+          item.classList.add("open");
+          body.classList.add("open");
+          trigger.setAttribute("aria-expanded", "true");
+          body.setAttribute("aria-hidden", "false");
+        }
+      });
+    });
+
+    /* ============================================================
+         LAZY IMAGE PLACEHOLDER (future use)
+      ============================================================ */
+    if ("IntersectionObserver" in window) {
+      const imgObs = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            const img = e.target;
+            if (img.dataset.src) {
+              img.src = img.dataset.src;
+              imgObs.unobserve(img);
+            }
+          }
+        });
+      });
+      document
+        .querySelectorAll("img[data-src]")
+        .forEach((img) => imgObs.observe(img));
+    }
+  </script>
+</body>
+
+</html>
